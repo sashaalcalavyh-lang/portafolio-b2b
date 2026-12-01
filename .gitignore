@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+fix_builder.py
+improve.py
+make_components.py

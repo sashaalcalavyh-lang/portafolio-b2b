@@ -4,15 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sasha | Data Scientist & AI Automation</title>
-    <meta name="description" content="Portafolio de Sasha Alcalá. Data Scientist, Analista de Datos y Especialista en Automatización de Procesos con IA.">
+    <meta name="description" content="Portafolio de Sasha Alcalá. Data Scientist, Arquitecta de Automatización IA, SaaS con FastAPI y Docker, WhatsApp Cloud API oficial de Meta y sistemas multi-agente.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Sasha Alcalá">
-    <meta name="keywords" content="Data Scientist, AI Automation, Python, SQL, n8n, Automatización de Procesos, Portafolio Web">
+    <meta name="keywords" content="Data Scientist, AI Automation, Python, FastAPI, PostgreSQL, Docker, n8n, WhatsApp Cloud API, Multi-LLM, RAG, MCP Servers, FFmpeg, Whisper, Portafolio Web">
     <link rel="canonical" href="https://portafolio.142.132.233.38.sslip.io/">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" href="/favicon.ico" sizes="any">
-    <meta property="og:title" content="Sasha Alcalá | Data & AI Automation">
-    <meta property="og:description" content="Automatizo procesos operativos y diseño estrategias de datos para escalar negocios sin fricción.">
+    <meta property="og:title" content="Sasha Alcalá | Data Scientist & AI Automation">
+    <meta property="og:description" content="Diseño y despliego plataformas SaaS, CRMs con IA (RAG), WhatsApp Cloud API oficial y pipelines autónomos en VPS Linux.">
     <meta property="og:url" content="https://portafolio.142.132.233.38.sslip.io/">
     <meta property="og:image" content="https://portafolio.142.132.233.38.sslip.io/public/perfil-sasha.jpg">
     <meta property="og:type" content="website">
@@ -46,7 +46,7 @@
         "https://www.instagram.com/vidayahora/",
         "https://www.tiktok.com/@vidayahora"
       ],
-      "knowsAbout": ["Data Science", "Python", "SQL", "n8n Automation", "Business Intelligence"]
+      "knowsAbout": ["Data Science", "Python", "FastAPI", "SQL", "PostgreSQL", "Docker", "n8n Automation", "WhatsApp Cloud API", "Multi-LLM & RAG", "MCP Servers", "FFmpeg & Faster-Whisper", "Business Intelligence"]
     }
     </script>
     <style>
@@ -1181,15 +1181,15 @@
         <div class="kpi-strip reveal">
             <div class="kpi-box">
                 <div class="kpi-num">-20 <span>hrs/sem</span></div>
-                <div class="kpi-desc">Ahorro promedio en gestión manual (Caso Clínica Lincoln)</div>
+                <div class="kpi-desc" data-i18n="kpi1Desc">Ahorro promedio en gestión manual (Caso Clínica Lincoln)</div>
             </div>
             <div class="kpi-box">
                 <div class="kpi-num">+30<span>%</span></div>
-                <div class="kpi-desc">Aumento en conversión de pagos (Caso Famores Flow)</div>
+                <div class="kpi-desc" data-i18n="kpi2Desc">Aumento en conversión de pagos (Caso Famores Flow)</div>
             </div>
             <div class="kpi-box">
-                <div class="kpi-num">100<span>%</span></div>
-                <div class="kpi-desc">Trazabilidad de datos con Python, SQL y n8n</div>
+                <div class="kpi-num">24/7</div>
+                <div class="kpi-desc" data-i18n="kpi3Desc">SaaS, WhatsApp Cloud API, CRM IA y Video en VPS Linux</div>
             </div>
         </div>
 
@@ -1206,6 +1206,7 @@
                 <button class="ai-example-chip" onclick="fillExample('Tengo una clínica y perdemos mucho tiempo confirmando citas y agendando pacientes manualmente')">🏥 Clínica + Agendamiento</button>
                 <button class="ai-example-chip" onclick="fillExample('Vendo por internet pero muchos clientes abandonan el pago y conciliar transferencias me toma horas')">🛒 Tienda Online + Cobros</button>
                 <button class="ai-example-chip" onclick="fillExample('Tenemos demasiadas planillas Excel desordenadas y no sabemos qué servicio o producto da más ganancia')">📊 Desorden en Excel + Reportes</button>
+                <button class="ai-example-chip" onclick="fillExample('Grabo videos cortos pero editar subtítulos, cortes y publicar Reels en redes sociales me quita horas')">🎬 Edición de Reels + Auto-DM</button>
             </div>
 
             <form class="ai-input-group" onsubmit="handleBusinessDiagnosis(event)">
@@ -1219,8 +1220,8 @@
 
         <div class="tech-marquee reveal">
             <div class="marquee-content">
-                <span>Python</span><span>SQL</span><span>n8n</span><span>AWS</span><span>Astro</span><span>Power BI</span><span>JavaScript</span><span>Tableau</span>
-                <span>Python</span><span>SQL</span><span>n8n</span><span>AWS</span><span>Astro</span><span>Power BI</span><span>JavaScript</span><span>Tableau</span>
+                <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>n8n</span><span>WhatsApp Cloud API</span><span>Multi-LLM &amp; RAG</span><span>React</span><span>FFmpeg &amp; Whisper</span><span>SQL</span><span>MCP</span><span>Linux VPS</span>
+                <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>n8n</span><span>WhatsApp Cloud API</span><span>Multi-LLM &amp; RAG</span><span>React</span><span>FFmpeg &amp; Whisper</span><span>SQL</span><span>MCP</span><span>Linux VPS</span>
             </div>
         </div>
 
@@ -1233,6 +1234,34 @@
         </div>
         <div class="bento-grid">
             
+            <!-- Proyectos Flagship 2026 (SaaS, CRM IA y Video Pipeline) -->
+            <a href="#trabajos" onclick="openCaseStudy('covet', event)" class="card featured-card reveal" data-category="web">
+                <h3>CoVet SaaS</h3>
+                <p data-i18n="cardCovetDesc">Plataforma clínica veterinaria multi-tenant con WhatsApp Cloud API oficial de Meta, triaje inteligente por especie, fichas SOAP con IA, recetas PDF firmadas y cobros con Mercado Pago.</p>
+                <div class="card-footer">
+                    <span class="badge badge-featured">FastAPI · WhatsApp API</span>
+                    <span class="badge badge-featured">★ Flagship SaaS</span>
+                </div>
+            </a>
+
+            <a href="#trabajos" onclick="openCaseStudy('sofia', event)" class="card featured-card reveal" data-category="web">
+                <h3>Sofía CRM Omnicanal</h3>
+                <p data-i18n="cardSofiaDesc">CRM self-hosted con asistente IA Multi-LLM (OpenRouter, Claude, OpenAI, Gemini), motor RAG de documentos, 4 plantillas de nicho en 1 clic, agenda integrada, widget embebible y sandbox en vivo.</p>
+                <div class="card-footer">
+                    <span class="badge badge-featured">Multi-LLM · RAG · Docker</span>
+                    <span class="badge badge-featured">★ Live Demo</span>
+                </div>
+            </a>
+
+            <a href="#trabajos" onclick="openCaseStudy('editor_video', event)" class="card featured-card reveal" data-category="data">
+                <h3 data-i18n="cardVideoTitle">Auto-Editor de Video IA &amp; Social Studio</h3>
+                <p data-i18n="cardVideoDesc">Pipeline autónomo 24/7 en VPS Linux (sin GPU): edita Reels desde Telegram con Faster-Whisper, zoom dinámico FFmpeg, sidechain ducking, publicación en 4 redes y motor Auto-DM propio a $0.</p>
+                <div class="card-footer">
+                    <span class="badge badge-featured">FFmpeg · Whisper · Meta API</span>
+                    <span class="badge badge-featured">★ AI Pipeline</span>
+                </div>
+            </a>
+
             <!-- Proyectos Principales (Webs) -->
             <a href="#trabajos" onclick="openCaseStudy('lincoln', event)" class="card featured-card reveal" data-category="web">
                 <h3>Lincoln Physiotherapies</h3>
@@ -1394,8 +1423,8 @@
                         <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
                     </div>
                     <div class="service-content">
-                        <h3 data-i18n="srv1Title">Automatización de Tareas (n8n)</h3>
-                        <p data-i18n="srv1Desc">Conecto tus aplicaciones del día a día (como agendas y planillas) para que trabajen solas. Elimino el ingreso manual de información, ahorrando horas de trabajo y reduciendo el margen de error a cero.</p>
+                        <h3 data-i18n="srv1Title">Automatización &amp; Agentes IA (n8n + MCP)</h3>
+                        <p data-i18n="srv1Desc">Conecto tus apps, APIs y servidores Linux VPS con flujos n8n, Docker y agentes IA con servidores MCP 24/7. Elimino tareas repetitivas sin depender de licencias mensuales costosas.</p>
                     </div>
                 </div>
 
@@ -1404,8 +1433,8 @@
                         <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
                     </div>
                     <div class="service-content">
-                        <h3 data-i18n="srv2Title">Embudos de Cobro y Seguimiento</h3>
-                        <p data-i18n="srv2Desc">Diseño flujos automáticos que disparan correos personalizados a tus clientes. Desde el resumen de la atención hasta el enlace de pago directo integrado, reduciendo la fricción para que cobres más rápido.</p>
+                        <h3 data-i18n="srv2Title">WhatsApp Cloud API &amp; CRMs con IA</h3>
+                        <p data-i18n="srv2Desc">Implemento asistentes oficiales en WhatsApp Business y CRMs self-hosted con base RAG (como Sofía CRM y CoVet) que responden con tus documentos, agendan y derivan a humanos.</p>
                     </div>
                 </div>
 
@@ -1414,8 +1443,8 @@
                         <svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
                     </div>
                     <div class="service-content">
-                        <h3 data-i18n="srv3Title">Estructuración de Datos</h3>
-                        <p data-i18n="srv3Desc">Mi cerebro detecta patrones y ordena la información. Tomo bases de datos desordenadas y las transformo mediante lógica implacable en sistemas limpios y organizados, listos para ser utilizados.</p>
+                        <h3 data-i18n="srv3Title">SaaS a Medida &amp; Embudos de Cobro</h3>
+                        <p data-i18n="srv3Desc">Desarrollo plataformas full-stack (FastAPI, PostgreSQL, React) con agendamiento, firma digital, generación de PDFs y pasarelas de pago (Mercado Pago, Flow) con conciliación automática.</p>
                     </div>
                 </div>
 
@@ -1424,8 +1453,8 @@
                         <svg viewBox="0 0 24 24"><path d="M3 3v18h18V3H3zm6 14H7v-5h2v5zm4 0h-2v-9h2v9zm4 0h-2v-3h2v3z"/></svg>
                     </div>
                     <div class="service-content">
-                        <h3 data-i18n="srv4Title">Análisis y Reportes Claros</h3>
-                        <p data-i18n="srv4Desc">Traduzco la información acumulada de tu operación en reportes visuales simples. Te entrego el escenario real de tu negocio para que tomes decisiones basadas en evidencia, nunca más en intuición.</p>
+                        <h3 data-i18n="srv4Title">Pipelines de Video IA &amp; Auto-DM</h3>
+                        <p data-i18n="srv4Desc">Construyo flujos autónomos de edición de video vertical (FFmpeg + Faster-Whisper), publicación en 4 redes sociales y motores propios de respuesta automática por comentarios y DMs.</p>
                     </div>
                 </div>
 
@@ -1434,8 +1463,8 @@
                         <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 9h-2V7h-2v5H6v2h2v5h2v-5h2v-2z"/></svg>
                     </div>
                     <div class="service-content">
-                        <h3 data-i18n="srv5Title">Integración Web y Reservas</h3>
-                        <p data-i18n="srv5Desc">Configuro y optimizo plataformas de agendamiento para capturar clientes automáticamente. Hago que la información viaje directo desde el clic en tu web hasta tu base de datos sin que muevas un dedo.</p>
+                        <h3 data-i18n="srv5Title">Limpieza y Estructuración de Datos</h3>
+                        <p data-i18n="srv5Desc">Transformo planillas Excel y bases desordenadas mediante Python y SQL en sistemas limpios, auditables y sin duplicados, listos para alimentar reportes y automatizaciones.</p>
                     </div>
                 </div>
 
@@ -1444,8 +1473,8 @@
                         <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
                     </div>
                     <div class="service-content">
-                        <h3 data-i18n="srv6Title">Optimización de UX Front-End</h3>
-                        <p data-i18n="srv6Desc">Audito y limpio visualmente tu plataforma web. Elimino la fricción en el proceso de compra estandarizando los pasos, para que el cliente tenga un viaje rápido, claro y enfocado en la conversión.</p>
+                        <h3 data-i18n="srv6Title">Dashboards, Reportes &amp; UX Web</h3>
+                        <p data-i18n="srv6Desc">Traduzco los datos de tu operación en KPIs visuales claros (Power BI, Tableau, Python) y optimizo interfaces web para reducir la fricción y mejorar la conversión.</p>
                     </div>
                 </div>
 
@@ -1527,7 +1556,10 @@
                     <h4 style="color: var(--accent-amber); margin-bottom: 0.5rem;" data-i18n="csResultTitle">Impacto / KPIs</h4>
                     <ul id="cs-results" style="color: var(--text-main); margin-left: 1.5rem; line-height: 1.6;"></ul>
                 </div>
-                <a id="cs-link" href="#" target="_blank" rel="noopener noreferrer" class="hero-cta" style="margin-top: 0; padding: 0.5rem 1.5rem; font-size: 1rem;" data-i18n="csVisit">Visitar Sitio</a>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+                    <a id="cs-link" href="#" target="_blank" rel="noopener noreferrer" class="hero-cta" style="margin-top: 0; padding: 0.55rem 1.5rem; font-size: 0.98rem;" data-i18n="csVisit">Visitar Sitio</a>
+                    <a id="cs-link-secondary" href="#" target="_blank" rel="noopener noreferrer" class="hero-cta hero-cta-secondary" style="display: none; margin-top: 0; padding: 0.55rem 1.4rem; font-size: 0.95rem;">Ver Recurso</a>
+                </div>
             </div>
         </div>
     </div>
@@ -1540,7 +1572,7 @@
             <div class="modal-inner">
                 <div class="modal-header">
                     <h2 class="glitch-effect">SASHA ALCALÁ</h2>
-                    <p class="subtitle">Data Scientist & Analyst | Automatización de Procesos con IA (n8n) | Soluciones Cloud</p>
+                    <p class="subtitle">Data Scientist &amp; AI Automation Architect | FastAPI, Docker, n8n, WhatsApp Cloud API &amp; Multi-Agent Systems</p>
                     <div class="contact-info">
                     <span>&#128205; Valparaíso / Santiago, Chile</span>
                     <span>&#9993;&#65039; sashaalcalavyh@gmail.com</span>
@@ -1555,7 +1587,7 @@
             </div>
 
             <div id="tab-perfil" class="tab-content" style="display:block;">
-                <p data-i18n="tabPerfilDesc">Me dedico al análisis de datos y a crear automatizaciones inteligentes para simplificar el día a día de los equipos de trabajo. Al venir del rubro de la gestión y los servicios, viví de cerca cómo el desorden administrativo le quita tiempo valioso a un negocio. Como entiendo perfectamente esos problemas desde adentro, combino esa mirada práctica con herramientas como Python, SQL, n8n y tecnologías Cloud. Lo que hago es crear soluciones inteligentes que eliminan las tareas repetitivas, para que el equipo tome decisiones basadas en datos reales y evidencia, en lugar de simples intuiciones. Hoy busco sumarme a un equipo innovador, de forma remota, que me desafíe a seguir evolucionando como profesional mientras aporto valor real.</p>
+                <p data-i18n="tabPerfilDesc">Soy Data Scientist y Arquitecta de Automatización con IA. Diseño y despliego productos completos en producción sobre Linux VPS y Docker: desde plataformas SaaS clínicas multi-tenant (CoVet) y CRMs omnicanal self-hosted con RAG (Sofía CRM), hasta pipelines autónomos de edición de video 24/7 (FFmpeg + Faster-Whisper) y sistemas multi-agente conectados por MCP y n8n. Al venir del rubro de gestión y servicios, combino visión operativa real con ingeniería práctica en Python, FastAPI, PostgreSQL y WhatsApp Cloud API oficial de Meta. Hoy ayudo a clínicas, agencias y empresas de forma remota (B2B, Fiverr y Upwork) a eliminar cuellos de botella con soluciones limpias, auditables y sin depender de suscripciones infladas.</p>
             </div>
 
             <div id="tab-aptitudes" class="tab-content">
@@ -1563,16 +1595,26 @@
                     <canvas id="skillsChart"></canvas>
                 </div>
                 <ul data-i18n="tabAptitudesList">
-                    <li><strong>Análisis y Datos:</strong> Python, SQL, Análisis Estadístico, Limpieza de Datos (Data Wrangling), Power BI, Tableau.</li>
-                    <li><strong>Desarrollo y UX:</strong> Astro, JavaScript (Vanilla), CSS, GitHub (Control de versiones), Diseño de embudos de conversión (UI/UX).</li>
-                    <li><strong>Inteligencia Artificial:</strong> Procesamiento de Lenguaje Natural (NLP), Redes Neuronales Profundas (DNN), Aprendizaje Profundo.</li>
-                    <li><strong>Automatización y Nube:</strong> n8n, Webhooks, Integraciones de LLMs, Pasarelas de pago (Flow), Sistemas de reserva (Amelia).</li>
-                    <li><strong>Idiomas:</strong> Español (Nativo), Inglés (Elementary), Portugués (Básico/Intermedio).</li>
+                    <li><strong>Backend, SaaS &amp; Infraestructura:</strong> Python 3.12, FastAPI, PostgreSQL, SQLAlchemy, Redis, Docker &amp; Docker Compose, Linux VPS (Hetzner), Caddy HTTPS, Git/GitHub.</li>
+                    <li><strong>IA, Agentes &amp; Automatización:</strong> n8n, Multi-LLM &amp; RAG (Claude, OpenAI, Gemini, OpenRouter), MCP Servers, WhatsApp Cloud API (Meta v21.0), Webhooks, Mercado Pago &amp; Flow.</li>
+                    <li><strong>Video IA &amp; Omnicanalidad:</strong> FFmpeg (Concat Demuxer &amp; Sidechain Ducking), Faster-Whisper, Meta Graph API, TikTok &amp; YouTube OAuth2, motores Auto-DM.</li>
+                    <li><strong>Ciencia de Datos &amp; Front-End:</strong> SQL, Análisis Estadístico, Data Wrangling, Machine Learning / DNN, Power BI, Tableau, React 19, Vite, Tailwind CSS, Astro.</li>
+                    <li><strong>Idiomas:</strong> Español (Nativo), Inglés (Conversacional), Portugués (Básico/Intermedio).</li>
                 </ul>
             </div>
 
             <div id="tab-experiencia" class="tab-content">
                 <div class="timeline">
+                    <div class="timeline-item">
+                        <h4 data-i18n="exp0Title">AI Automation Architect &amp; Full-Stack Builder | Productos Propios &amp; Freelance B2B</h4>
+                        <span data-i18n="exp0Date">2026 – Presente | Remoto (Chile / Internacional)</span>
+                        <ul data-i18n="exp0List">
+                            <li><strong>CoVet SaaS (Plataforma Clínica Veterinaria):</strong> Arquitectura multi-tenant en FastAPI + PostgreSQL + Docker, WhatsApp Cloud API v21.0 con triaje por especie, fichas SOAP con IA, firma digital + recetas PDF, Mercado Pago y backups cifrados AES-256.</li>
+                            <li><strong>Sofía CRM Omnicanal (Self-Hosted IA):</strong> Backend FastAPI + React 19 + PostgreSQL/Redis con cerebro Multi-LLM con failover y tope mensual USD, base RAG (PDF/DOCX/XLSX), 4 plantillas de nicho en 1 clic, widget embebible y sandbox público /demo.</li>
+                            <li><strong>Auto-Editor de Video 24/7 &amp; Social Studio:</strong> Pipeline autónomo en VPS Linux sin GPU (~80 MB RAM) con Faster-Whisper, zoom dinámico FFmpeg, sidechain audio ducking, publicación multired (IG/TikTok/YT/FB) y motor Auto-DM propio a $0.</li>
+                            <li><strong>Sebastián Core (Multi-Agente &amp; MCP):</strong> Ecosistema 24/7 en Hetzner con memoria sincronizada en Obsidian, servidores MCP con autenticación HTTPS Bearer, cola HITL SQLite y monitoreo automatizado.</li>
+                        </ul>
+                    </div>
                     <div class="timeline-item">
                         <h4 data-i18n="exp1Title">Data Analyst & GenAI Automation Specialist | Freelance / Proyecto: Famores</h4>
                         <span data-i18n="exp1Date">Marzo 2026 – Junio 2026 | Remoto</span>
@@ -1686,43 +1728,208 @@
         }
 
         const caseStudies = {
-            lincoln: { title: "Lincoln Physiotherapies", problem: "La clínica perdía decenas de horas semanales en la gestión manual de agendamientos y correos de seguimiento, generando cuellos de botella y pérdida de clientes potenciales.", solution: "Arquitectura B2B utilizando n8n para conectar los formularios web con la base de datos de pacientes, creando un embudo automatizado de captación y reservas directas.", results: ["<li>+40% en eficiencia operativa y ahorro de 20hrs/semana.</li>", "<li>0% de error en el ingreso de datos manual.</li>", "<li>Aumento del 25% en reservas concretadas.</li>"], link: "https://lincolnphysiotherapist.com" },
-            famores: { title: "Famores", problem: "El flujo de compra generaba fricción y los clientes abandonaban el carrito, sumado a una mala trazabilidad de los pagos por parte de la administración.", solution: "Optimización de la UX del Front-End en el checkout, junto a la integración directa de la pasarela de pagos Flow y un sistema de notificaciones por WhatsApp.", results: ["<li>+30% de aumento en la tasa de conversión.</li>", "<li>Checkout reducido a solo 3 pasos simples.</li>", "<li>Trazabilidad en tiempo real de ingresos.</li>"], link: "https://famores.com" },
-            petexotic: { title: "Pet Exotic", problem: "Desorden administrativo y falta de claridad en los servicios ofrecidos, dificultando la visibilidad del negocio para nuevos clientes y el control interno.", solution: "Desarrollo de un portal integral para digitalizar flujos de información y estandarizar los valores de consultas, implementando bases de datos escalables.", results: ["<li>Digitalización total de la gestión de precios.</li>", "<li>Mayor accesibilidad para los pacientes.</li>", "<li>Estructuración limpia de la base de datos interna.</li>"], link: "https://sites.google.com/petexotic.cl/valorconsulta/página-principal" },
-            portafolio: { title: "Portafolio Automático", problem: "Necesidad de crear un portafolio profesional para exhibir proyectos de datos y automatizaciones, sin depender de constructores lentos o código estático difícil de mantener.", solution: "Desarrollo de un generador web utilizando Python (builder.py) que consume la API de GitHub para mostrar repositorios públicos y construye todo el HTML dinámicamente con estética B2B.", results: ["<li>Generación instantánea de portafolio (Zero config)</li>", "<li>Sincronización en tiempo real con GitHub API</li>", "<li>Estructura modular en un solo script mantenible</li>"], link: "https://github.com/sashaalcalavyh-lang/portafolio-b2b" }
+            covet: {
+                es: {
+                    title: "CoVet SaaS — Plataforma Clínica Veterinaria + IA",
+                    problem: "Las clínicas veterinarias dependen de planillas dispersas, agendas saturadas por WhatsApp y recetas manuales, perdiendo horas diarias en triaje repetitivo, confirmaciones de citas y seguimiento de pagos.",
+                    solution: "Plataforma SaaS multi-tenant (FastAPI + PostgreSQL + Docker + Caddy) con WhatsApp Cloud API oficial de Meta v21.0, triaje inteligente para 5 especies (11 casos clínicos), fichas médicas SOAP asistidas por IA, firma manuscrita en canvas, recetas y certificados PDF con URLs firmadas, 50 fichas educativas y pagos Mercado Pago.",
+                    results: [
+                        "<li>Arquitectura multi-tenant aislada con branding White-Label por clínica y auditoría clínica inmutable (Ley 21.719).</li>",
+                        "<li>Recordatorios automáticos 24h a $0 vía WhatsApp Cloud API + fallback por correo Brevo y comprobación de pagos.</li>",
+                        "<li>Seguridad enterprise: PBKDF2-HMAC-SHA256, webhooks firmados HMAC, backups diarios cifrados AES-256 y 30/30 tests aprobados.</li>"
+                    ],
+                    linkLabel: "Ver Plataforma CoVet",
+                    secondaryLabel: "Ver Código en GitHub"
+                },
+                en: {
+                    title: "CoVet SaaS — Veterinary Clinic Platform + AI",
+                    problem: "Veterinary clinics rely on scattered spreadsheets, overwhelmed WhatsApp threads, and manual prescriptions, losing hours daily on repetitive triage, appointment confirmations, and payment tracking.",
+                    solution: "Multi-tenant SaaS platform (FastAPI + PostgreSQL + Docker + Caddy) integrating Meta's official WhatsApp Cloud API v21.0, smart triage across 5 species (11 clinical scenarios), AI-assisted SOAP clinical notes, canvas handwritten signatures, signed PDF prescriptions/certificates, 50 care cards, and Mercado Pago checkout.",
+                    results: [
+                        "<li>Isolated multi-tenant architecture with White-Label clinic branding and immutable clinical audit logs (Law 21.719).</li>",
+                        "<li>Automated 24h $0 reminders via WhatsApp Cloud API + Brevo email fallback and receipt validation.</li>",
+                        "<li>Enterprise hardening: PBKDF2-HMAC-SHA256 auth, HMAC-verified webhooks, daily AES-256 encrypted PostgreSQL backups, and 30/30 passing tests.</li>"
+                    ],
+                    linkLabel: "Open CoVet Platform",
+                    secondaryLabel: "View GitHub Repo"
+                },
+                pt: {
+                    title: "CoVet SaaS — Plataforma Clínica Veterinária + IA",
+                    problem: "Clínicas veterinárias dependem de planilhas dispersas, WhatsApp lotado e receitas manuais, perdendo horas diárias em triagem repetitiva, confirmações de consultas e conferência de pagamentos.",
+                    solution: "Plataforma SaaS multi-tenant (FastAPI + PostgreSQL + Docker + Caddy) com WhatsApp Cloud API oficial da Meta v21.0, triagem inteligente para 5 espécies, prontuários SOAP com IA, assinatura digital em canvas, receitas PDF com URLs assinadas e checkout Mercado Pago.",
+                    results: [
+                        "<li>Arquitetura multi-tenant isolada com White-Label por clínica e auditoria clínica imutável (Lei 21.719).</li>",
+                        "<li>Lembretes automáticos 24h a $0 via WhatsApp Cloud API + fallback de e-mail Brevo e validação de comprovantes.</li>",
+                        "<li>Segurança enterprise: PBKDF2-HMAC-SHA256, webhooks HMAC, backups diários criptografados AES-256 e 30/30 testes aprovados.</li>"
+                    ],
+                    linkLabel: "Ver Plataforma CoVet",
+                    secondaryLabel: "Ver Código no GitHub"
+                },
+                link: "https://vet.142.132.233.38.sslip.io/",
+                secondaryLink: "https://github.com/sashaalcalavyh-lang/vet"
+            },
+            sofia: {
+                es: {
+                    title: "Sofía CRM Omnicanal — CRM Self-Hosted con IA & RAG",
+                    problem: "Negocios y agencias pagan suscripciones elevadas por CRMs cerrados y chatbots rígidos donde no controlan sus datos, no tienen límite de gasto en modelos de IA ni trazabilidad de por qué respondió el bot.",
+                    solution: "CRM 100% self-hosted desplegable en minutos vía Docker Compose / Coolify (FastAPI + React 19 + PostgreSQL + Redis). Incluye cerebro Multi-LLM (OpenRouter, Claude, OpenAI, Gemini, DeepSeek) con failover y tope mensual en USD, arquitectura de 5 capas de prompt + inspector 'El Ojo', motor RAG (PDF/DOCX/XLSX/CSV), 4 plantillas de nicho en 1 clic, agenda integrada, Inbox con toma de control humano y widget web embebible.",
+                    results: [
+                        "<li>100% propiedad del cliente con cifrado Fernet, PBKDF2-HMAC-SHA256, cookies HttpOnly y candado de dominios en widget.js.</li>",
+                        "<li>Control de costos real: aviso al 80% y auto-pausa al 100% del presupuesto mensual, compatible con modelos $0 en OpenRouter.</li>",
+                        "<li>Sandbox público /demo en producción respondiendo con RAG real, verificado con 6/6 pruebas E2E automatizadas.</li>"
+                    ],
+                    linkLabel: "Probar Demo en Vivo",
+                    secondaryLabel: "Abrir Portal Sofía CRM"
+                },
+                en: {
+                    title: "Sofía Omnichannel CRM — Self-Hosted AI CRM & RAG",
+                    problem: "Businesses and agencies overpay for closed SaaS CRMs and rigid chatbots without owning their data, spending caps on AI APIs, or visibility into why an agent replied a certain way.",
+                    solution: "100% self-hosted CRM deployable in minutes via Docker Compose / Coolify (FastAPI + React 19 + PostgreSQL + Redis). Features a Multi-LLM brain (OpenRouter, Claude, OpenAI, Gemini, DeepSeek) with automatic failover & monthly USD spend cap, 5-layer prompt architecture + 'El Ojo' trace inspector, hybrid RAG (PDF/DOCX/XLSX/CSV), 1-click niche templates, built-in calendar, human takeover Inbox, and domain-locked embeddable web widget.",
+                    results: [
+                        "<li>100% client-owned infrastructure with Fernet encryption, PBKDF2-HMAC-SHA256, HttpOnly sessions, and strict widget domain locking.</li>",
+                        "<li>Hard cost governance: 80% alert + 100% automatic pause on monthly spend cap, including $0 OpenRouter support.</li>",
+                        "<li>Live public /demo sandbox powered by real document RAG, verified with 6/6 automated E2E tests.</li>"
+                    ],
+                    linkLabel: "Try Live Demo",
+                    secondaryLabel: "Open Sofía CRM Portal"
+                },
+                pt: {
+                    title: "Sofía CRM Omnicanal — CRM Self-Hosted com IA & RAG",
+                    problem: "Empresas e agências pagam assinaturas caras em CRMs fechados e chatbots rígidos sem controle real dos dados, sem limite de gasto em LLMs nem rastreabilidade das respostas.",
+                    solution: "CRM 100% self-hosted implantável em minutos com Docker Compose / Coolify (FastAPI + React 19 + PostgreSQL + Redis). Inclui cérebro Multi-LLM (OpenRouter, Claude, OpenAI, Gemini, DeepSeek) com failover e teto mensal em USD, arquitetura de 5 camadas de prompt + inspetor 'El Ojo', motor RAG (PDF/DOCX/XLSX/CSV), 4 modelos de nicho em 1 clique, agenda, Inbox com controle humano e widget incorporável.",
+                    results: [
+                        "<li>100% propriedade do cliente com criptografia Fernet, PBKDF2-HMAC-SHA256, sessões HttpOnly e trava de domínios no widget.js.</li>",
+                        "<li>Governança de custos: alerta em 80% e pausa automática em 100% do limite mensal, compatível com modelos $0 via OpenRouter.</li>",
+                        "<li>Sandbox público /demo no ar respondendo com RAG real, validado com 6/6 testes E2E automatizados.</li>"
+                    ],
+                    linkLabel: "Testar Demo ao Vivo",
+                    secondaryLabel: "Abrir Portal Sofía CRM"
+                },
+                link: "https://sofia.142.132.233.38.sslip.io/demo",
+                secondaryLink: "https://sofia.142.132.233.38.sslip.io/"
+            },
+            editor_video: {
+                es: {
+                    title: "Auto-Editor de Video IA 24/7 & Social Studio",
+                    problem: "Editar videos verticales con subtítulos precisos, cortes de ritmo, música nivelada, publicar en 4 redes sociales y responder comentarios/DMs manualmente consumía horas por cada Reel o requería suscripciones costosas.",
+                    solution: "Pipeline autónomo en Python 3.12 + FastAPI sobre VPS Linux de 4 GB RAM (sin GPU). Recibe el video crudo desde Telegram, transcribe y refina subtítulos en español con Faster-Whisper, aplica zoom dinámico 1.13x, overlays difuminados y música Lo-Fi con Sidechain Audio Ducking vía FFmpeg Concat Demuxer (~80 MB RAM), publica en 1 clic en Instagram, TikTok, YouTube Shorts y Facebook, e incluye un motor Auto-DM propio estilo ManyChat a $0.",
+                    results: [
+                        "<li>Edición vertical automática 24/7 sin GPU y con pico de solo ~80 MB RAM (arquitectura anti-OOM en VPS económico).</li>",
+                        "<li>Estudio web propio con simulador multired, banco SQLite de 100 guiones y publicación conectada a 4 plataformas (OAuth2 + Meta Graph API v21.0).</li>",
+                        "<li>Motor Auto-Reply & Auto-DM propio a $0 que detecta keywords en comentarios y entrega PDFs/enlaces de agenda automáticamente.</li>"
+                    ],
+                    linkLabel: "Ver PDF de Arquitectura",
+                    secondaryLabel: "Ver Reel Editado (YouTube)"
+                },
+                en: {
+                    title: "24/7 AI Video Auto-Editor & Social Studio",
+                    problem: "Editing vertical videos with accurate subtitles, pacing zooms, ducked background music, publishing across 4 platforms, and replying to comments/DMs manually took hours per Reel or required stacked monthly SaaS tools.",
+                    solution: "Autonomous Python 3.12 + FastAPI pipeline running on a 4 GB RAM Linux VPS (zero GPU required). Receives raw footage via Telegram, generates refined Spanish captions with Faster-Whisper, applies 1.13x dynamic face zooms, feathered overlays, and Lo-Fi music with FFmpeg Sidechain Audio Ducking (~80 MB RAM via Concat Demuxer), publishes in 1 click to Instagram, TikTok, YouTube Shorts & Facebook, and runs a custom $0 Auto-DM lead engine.",
+                    results: [
+                        "<li>24/7 automated vertical video editing with zero GPU and ~80 MB peak RAM (anti-OOM Linux VPS architecture).</li>",
+                        "<li>Custom web studio featuring multi-network preview simulator, 100-script SQLite library, and 4 connected networks (OAuth2 + Meta Graph API v21.0).</li>",
+                        "<li>In-house $0 ManyChat-style Auto-Reply & Auto-DM engine delivering lead magnets and booking links from comment keywords.</li>"
+                    ],
+                    linkLabel: "View Architecture PDF",
+                    secondaryLabel: "Watch Edited Reel (YouTube)"
+                },
+                pt: {
+                    title: "Auto-Editor de Vídeo IA 24/7 & Social Studio",
+                    problem: "Editar vídeos verticais com legendas precisas, cortes dinâmicos, trilha nivelada, publicar em 4 redes e responder comentários/DMs manualmente consumia horas por Reel ou exigia várias assinaturas pagas.",
+                    solution: "Pipeline autônomo em Python 3.12 + FastAPI em VPS Linux de 4 GB RAM (sem GPU). Recebe o vídeo bruto via Telegram, gera legendas com Faster-Whisper, aplica zoom dinâmico 1.13x, overlays suaves e música Lo-Fi com Sidechain Audio Ducking via FFmpeg Concat Demuxer (~80 MB RAM), publica em 1 clique no Instagram, TikTok, YouTube Shorts e Facebook, com motor Auto-DM próprio a $0.",
+                    results: [
+                        "<li>Edição vertical automática 24/7 sem GPU e com pico de apenas ~80 MB RAM (arquitetura anti-OOM em VPS econômico).</li>",
+                        "<li>Estúdio web próprio com simulador multirrede, banco SQLite de 100 roteiros e publicação nas 4 plataformas (OAuth2 + Meta Graph API v21.0).</li>",
+                        "<li>Motor Auto-Reply & Auto-DM próprio a $0 que detecta palavras-chave nos comentários e envia PDFs e links de agendamento.</li>"
+                    ],
+                    linkLabel: "Ver PDF de Arquitetura",
+                    secondaryLabel: "Ver Reel Editado (YouTube)"
+                },
+                link: "https://142.132.233.38.sslip.io/reels-studio/pdf/arquitectura-editor-ia.pdf",
+                secondaryLink: "https://www.youtube.com/shorts/R_0OCvPDrN0"
+            },
+            lincoln: {
+                es: { title: "Lincoln Physiotherapies", problem: "La clínica perdía decenas de horas semanales en la gestión manual de agendamientos y correos de seguimiento, generando cuellos de botella y pérdida de clientes potenciales.", solution: "Arquitectura B2B utilizando n8n para conectar los formularios web con la base de datos de pacientes, creando un embudo automatizado de captación y reservas directas.", results: ["<li>+40% en eficiencia operativa y ahorro de 20hrs/semana.</li>", "<li>0% de error en el ingreso de datos manual.</li>", "<li>Aumento del 25% en reservas concretadas.</li>"] },
+                en: { title: "Lincoln Physiotherapies", problem: "The clinic lost dozens of hours weekly to manual appointment scheduling and follow-up emails, creating bottlenecks and dropped leads.", solution: "B2B architecture built with n8n connecting web booking forms (Amelia) to the patient database, creating an automated lead-capture and direct booking funnel.", results: ["<li>+40% operational efficiency and ~20 hrs/week saved.</li>", "<li>0% manual data-entry errors.</li>", "<li>+25% increase in completed bookings.</li>"] },
+                pt: { title: "Lincoln Physiotherapies", problem: "A clínica perdia dezenas de horas semanais com agendamentos manuais e e-mails de acompanhamento, gerando gargalos e perda de potenciais clientes.", solution: "Arquitetura B2B com n8n conectando formulários web (Amelia) ao banco de pacientes, criando um funil automatizado de captação e reservas diretas.", results: ["<li>+40% em eficiência operacional e economia de 20h/semana.</li>", "<li>0% de erro na digitação manual de dados.</li>", "<li>Aumento de 25% em agendamentos concluídos.</li>"] },
+                link: "https://lincolnphysiotherapist.com"
+            },
+            famores: {
+                es: { title: "Famores", problem: "El flujo de compra generaba fricción y los clientes abandonaban el carrito, sumado a una mala trazabilidad de los pagos por parte de la administración.", solution: "Optimización de la UX del Front-End en el checkout, junto a la integración directa de la pasarela de pagos Flow y un sistema de notificaciones por WhatsApp.", results: ["<li>+30% de aumento en la tasa de conversión.</li>", "<li>Checkout reducido a solo 3 pasos simples.</li>", "<li>Trazabilidad en tiempo real de ingresos.</li>"] },
+                en: { title: "Famores", problem: "High checkout friction caused cart abandonment alongside poor payment visibility for the administrative team.", solution: "Front-end UX checkout refactoring integrated directly with the Flow payment gateway and automated WhatsApp order notifications.", results: ["<li>+30% increase in payment conversion rate.</li>", "<li>Checkout streamlined to just 3 simple steps.</li>", "<li>Real-time revenue traceability.</li>"] },
+                pt: { title: "Famores", problem: "O fluxo de compra gerava atrito e abandono de carrinho, somado à baixa rastreabilidade dos pagamentos pela administração.", solution: "Otimização de UX no Front-End do checkout integrada ao gateway Flow e notificações automáticas via WhatsApp.", results: ["<li>+30% de aumento na taxa de conversão de pagamentos.</li>", "<li>Checkout reduzido para apenas 3 passos simples.</li>", "<li>Rastreabilidade de receitas em tempo real.</li>"] },
+                link: "https://famores.com"
+            },
+            petexotic: {
+                es: { title: "Pet Exotic", problem: "Desorden administrativo y falta de claridad en los servicios ofrecidos, dificultando la visibilidad del negocio para nuevos clientes y el control interno.", solution: "Desarrollo de un portal integral para digitalizar flujos de información y estandarizar los valores de consultas, implementando bases de datos escalables.", results: ["<li>Digitalización total de la gestión de precios.</li>", "<li>Mayor accesibilidad para los pacientes.</li>", "<li>Estructuración limpia de la base de datos interna.</li>"] },
+                en: { title: "Pet Exotic", problem: "Administrative clutter and unclear consultation pricing hindered visibility for new clients and internal operational control.", solution: "Comprehensive web portal digitizing clinic information workflows, standardizing consultation pricing, and structuring scalable internal databases.", results: ["<li>Complete digitization of consultation pricing management.</li>", "<li>Clearer self-service accessibility for pet owners.</li>", "<li>Clean, structured internal operations database.</li>"] },
+                pt: { title: "Pet Exotic", problem: "Desordem administrativa e falta de clareza nos valores das consultas dificultavam o atendimento a novos clientes e o controle interno.", solution: "Desenvolvimento de portal para digitalizar fluxos de informação, padronizar tabelas de consultas e estruturar bancos de dados internos.", results: ["<li>Digitalização completa da gestão de preços.</li>", "<li>Maior acessibilidade para os tutores.</li>", "<li>Estruturação limpa da base de dados interna.</li>"] },
+                link: "https://sites.google.com/petexotic.cl/valorconsulta/página-principal"
+            },
+            portafolio: {
+                es: { title: "Portafolio Automático", problem: "Necesidad de crear un portafolio profesional para exhibir proyectos de datos y automatizaciones, sin depender de constructores lentos o código estático difícil de mantener.", solution: "Desarrollo de un generador web utilizando Python (builder.py) que consume la API de GitHub para mostrar repositorios públicos y construye todo el HTML dinámicamente con estética B2B.", results: ["<li>Generación instantánea de portafolio (Zero config)</li>", "<li>Sincronización en tiempo real con GitHub API</li>", "<li>Estructura modular en un solo script mantenible</li>"] },
+                en: { title: "Automated B2B Portfolio", problem: "Need for a fast, professional portfolio showcasing data and automation work without slow page builders or heavy frameworks.", solution: "Custom Python web builder consuming the GitHub API to render public repositories into a lightweight single-file B2B web app deployed on Caddy HTTPS with 100/100 Lighthouse scores.", results: ["<li>Zero-config automated HTML generation</li>", "<li>Real-time sync with GitHub API</li>", "<li>100/100 Accessibility, Best Practices & SEO verified</li>"] },
+                pt: { title: "Portfólio Automático", problem: "Necessidade de um portfólio rápido para exibir projetos de dados e automação sem depender de construtores lentos ou frameworks pesados.", solution: "Gerador web em Python consumindo a API do GitHub para construir uma web app B2B leve publicada em Caddy HTTPS com nota 100/100 no Lighthouse.", results: ["<li>Geração automatizada de portfólio (Zero config)</li>", "<li>Sincronização automática com GitHub API</li>", "<li>100/100 em Acessibilidade, Boas Práticas e SEO</li>"] },
+                link: "https://github.com/sashaalcalavyh-lang/portafolio-b2b"
+            }
         };
 
+        let activeCaseStudyId = null;
         function openCaseStudy(id, e) {
             if(e) e.preventDefault();
-            const data = caseStudies[id];
+            const entry = caseStudies[id];
+            if (!entry) return;
+            activeCaseStudyId = id;
+            const data = entry[currentLang] || entry.es;
             document.getElementById('cs-title').innerText = data.title;
             document.getElementById('cs-problem').innerText = data.problem;
             document.getElementById('cs-solution').innerText = data.solution;
             document.getElementById('cs-results').innerHTML = data.results.join('');
-            document.getElementById('cs-link').href = data.link;
+            const linkEl = document.getElementById('cs-link');
+            linkEl.href = entry.link;
+            linkEl.innerText = data.linkLabel || (i18n[currentLang] && i18n[currentLang].csVisit) || 'Visitar Sitio';
+            const secEl = document.getElementById('cs-link-secondary');
+            if (secEl) {
+                if (entry.secondaryLink) {
+                    secEl.href = entry.secondaryLink;
+                    secEl.innerText = data.secondaryLabel || 'Ver más';
+                    secEl.style.display = 'inline-block';
+                } else {
+                    secEl.style.display = 'none';
+                }
+            }
             document.getElementById('caseStudyModal').style.display = 'block';
             document.body.style.overflow = 'hidden';
         }
 
         const i18n = {
             es: { heroCta: "Agendar Asesoría", sectionTestimonials: "Testimonios",
+                  kpi1Desc: "Ahorro promedio en gestión manual (Caso Clínica Lincoln)",
+                  kpi2Desc: "Aumento en conversión de pagos (Caso Famores Flow)",
+                  kpi3Desc: "SaaS, WhatsApp Cloud API, CRM IA y Video en VPS Linux",
                   menuAbout: "Sobre mí", menuWork: "Trabajos realizados", menuServices: "Servicios", sectionWork: "Trabajos Realizados", sectionServices: "Servicios", tabProfile: "Perfil Profesional", tabSkills: "Aptitudes y Tecnologías", tabExp: "Experiencia", tabEdu: "Educación",
                   filterAll: "Todos", filterWeb: "Web & Gestión", filterData: "Data & Automations",
+                  cardCovetDesc: "Plataforma clínica veterinaria multi-tenant con WhatsApp Cloud API oficial de Meta, triaje inteligente por especie, fichas SOAP con IA, recetas PDF firmadas y cobros con Mercado Pago.",
+                  cardSofiaDesc: "CRM self-hosted con asistente IA Multi-LLM (OpenRouter, Claude, OpenAI, Gemini), motor RAG de documentos, 4 plantillas de nicho en 1 clic, agenda integrada, widget embebible y sandbox en vivo.",
+                  cardVideoTitle: "Auto-Editor de Video IA &amp; Social Studio",
+                  cardVideoDesc: "Pipeline autónomo 24/7 en VPS Linux (sin GPU): edita Reels desde Telegram con Faster-Whisper, zoom dinámico FFmpeg, sidechain ducking, publicación en 4 redes y motor Auto-DM propio a $0.",
                   cardLincolnDesc: "Plataforma web con integración Front-End y Arquitectura Back-End (n8n). Captura de leads automática, agendamientos y embudos de ventas para clínica.",
                   cardFamoresDesc: "Arquitectura de Checkout, optimización de UX y Automatización Operativa. Integración de pasarelas de pago Flow con mensajería inteligente por WhatsApp.",
                   cardPetDesc: "Sitio web interno/público para clínica veterinaria. Optimización de procesos administrativos, gestión de información de valor de consultas y digitalización de flujos.",
-                  srv1Title: "Automatización de Tareas (n8n)", srv1Desc: "Conecto tus aplicaciones del día a día (como agendas y planillas) para que trabajen solas. Elimino el ingreso manual de información, ahorrando horas de trabajo y reduciendo el margen de error a cero.",
-                  srv2Title: "Embudos de Cobro y Seguimiento", srv2Desc: "Diseño flujos automáticos que disparan correos personalizados a tus clientes. Desde el resumen de la atención hasta el enlace de pago directo integrado, reduciendo la fricción para que cobres más rápido.",
-                  srv3Title: "Estructuración de Datos", srv3Desc: "Mi cerebro detecta patrones y ordena la información. Tomo bases de datos desordenadas y las transformo mediante lógica implacable en sistemas limpios y organizados, listos para ser utilizados.",
-                  srv4Title: "Análisis y Reportes Claros", srv4Desc: "Traduzco la información acumulada de tu operación en reportes visuales simples. Te entrego el escenario real de tu negocio para que tomes decisiones basadas en evidencia, nunca más en intuición.",
-                  srv5Title: "Integración Web y Reservas", srv5Desc: "Configuro y optimizo plataformas de agendamiento para capturar clientes automáticamente. Hago que la información viaje directo desde el clic en tu web hasta tu base de datos sin que muevas un dedo.",
-                  srv6Title: "Optimización de UX Front-End", srv6Desc: "Audito y limpio visualmente tu plataforma web. Elimino la fricción en el proceso de compra estandarizando los pasos, para que el cliente tenga un viaje rápido, claro y enfocado en la conversión.",
+                  srv1Title: "Automatización &amp; Agentes IA (n8n + MCP)", srv1Desc: "Conecto tus apps, APIs y servidores Linux VPS con flujos n8n, Docker y agentes IA con servidores MCP 24/7. Elimino tareas repetitivas sin depender de licencias mensuales costosas.",
+                  srv2Title: "WhatsApp Cloud API &amp; CRMs con IA", srv2Desc: "Implemento asistentes oficiales en WhatsApp Business y CRMs self-hosted con base RAG (como Sofía CRM y CoVet) que responden con tus documentos, agendan y derivan a humanos.",
+                  srv3Title: "SaaS a Medida &amp; Embudos de Cobro", srv3Desc: "Desarrollo plataformas full-stack (FastAPI, PostgreSQL, React) con agendamiento, firma digital, generación de PDFs y pasarelas de pago (Mercado Pago, Flow) con conciliación automática.",
+                  srv4Title: "Pipelines de Video IA &amp; Auto-DM", srv4Desc: "Construyo flujos autónomos de edición de video vertical (FFmpeg + Faster-Whisper), publicación en 4 redes sociales y motores propios de respuesta automática por comentarios y DMs.",
+                  srv5Title: "Limpieza y Estructuración de Datos", srv5Desc: "Transformo planillas Excel y bases desordenadas mediante Python y SQL en sistemas limpios, auditables y sin duplicados, listos para alimentar reportes y automatizaciones.",
+                  srv6Title: "Dashboards, Reportes &amp; UX Web", srv6Desc: "Traduzco los datos de tu operación en KPIs visuales claros (Power BI, Tableau, Python) y optimizo interfaces web para reducir la fricción y mejorar la conversión.",
                   cardPortafolioDesc: "Desarrollo de un portafolio web personal utilizando un script automatizado en Python para integrar la API de GitHub dinámicamente sin frameworks pesados.", csProblemPortafolio: "Necesidad de crear un portafolio profesional para exhibir proyectos de datos y automatizaciones, sin depender de constructores lentos o código estático difícil de mantener.", csSolutionPortafolio: "Desarrollo de un generador web utilizando Python (builder.py) que consume la API de GitHub para mostrar repositorios públicos y construye todo el HTML dinámicamente.", csResultPortafolio1: "Generación instantánea de portafolio (Zero config)", csResultPortafolio2: "Sincronización automática con GitHub API", csResultPortafolio3: "Estructura mantenible y ultra ligera",
                   csProblemTitle: "El Desafío", csSolutionTitle: "La Solución", csResultTitle: "Impacto / KPIs", csVisit: "Visitar Sitio",
                   test1Desc: '"La automatización de nuestros agendamientos nos ahorró casi 20 horas semanales de gestión manual. El sistema funciona solo."', test1Role: "Automatización n8n & Reservas",
                   test2Desc: '"El nuevo flujo de checkout y los recordatorios automáticos por WhatsApp aumentaron nuestra conversión de pagos un 30%."', test2Role: "Optimización UX & Pagos",
-                  test3Desc: '"Organizó nuestra base de datos por completo y nos entregó visibilidad real sobre qué consultas generan más ingresos."',                   tabPerfilDesc: "Me dedico al análisis de datos y a crear automatizaciones inteligentes para simplificar el día a día de los equipos de trabajo. Al venir del rubro de la gestión y los servicios, viví de cerca cómo el desorden administrativo le quita tiempo valioso a un negocio. Como entiendo perfectamente esos problemas desde adentro, combino esa mirada práctica con herramientas como Python, SQL, n8n y tecnologías Cloud. Lo que hago es crear soluciones inteligentes que eliminan las tareas repetitivas, para que el equipo tome decisiones basadas en datos reales y evidencia, en lugar de simples intuiciones. Hoy busco sumarme a un equipo innovador, de forma remota, que me desafíe a seguir evolucionando como profesional mientras aporto valor real.",
-                  tabAptitudesList: "<li><strong>Análisis y Datos:</strong> Python, SQL, Análisis Estadístico, Limpieza de Datos (Data Wrangling), Power BI, Tableau.</li><li><strong>Desarrollo y UX:</strong> Astro, JavaScript (Vanilla), CSS, GitHub (Control de versiones), Diseño de embudos de conversión (UI/UX).</li><li><strong>Inteligencia Artificial:</strong> Procesamiento de Lenguaje Natural (NLP), Redes Neuronales Profundas (DNN), Aprendizaje Profundo.</li><li><strong>Automatización y Nube:</strong> n8n, Webhooks, Integraciones de LLMs, Pasarelas de pago (Flow), Sistemas de reserva (Amelia).</li><li><strong>Idiomas:</strong> Español (Nativo), Inglés (Elementary), Portugués (Básico/Intermedio).</li>",
+                  test3Desc: '"Organizó nuestra base de datos por completo y nos entregó visibilidad real sobre qué consultas generan más ingresos."', test3Role: "Estructuración de Datos",
+                  tabPerfilDesc: "Soy Data Scientist y Arquitecta de Automatización con IA. Diseño y despliego productos completos en producción sobre Linux VPS y Docker: desde plataformas SaaS clínicas multi-tenant (CoVet) y CRMs omnicanal self-hosted con RAG (Sofía CRM), hasta pipelines autónomos de edición de video 24/7 (FFmpeg + Faster-Whisper) y sistemas multi-agente conectados por MCP y n8n. Al venir del rubro de gestión y servicios, combino visión operativa real con ingeniería práctica en Python, FastAPI, PostgreSQL y WhatsApp Cloud API oficial de Meta. Hoy ayudo a clínicas, agencias y empresas de forma remota (B2B, Fiverr y Upwork) a eliminar cuellos de botella con soluciones limpias, auditables y sin depender de suscripciones infladas.",
+                  tabAptitudesList: "<li><strong>Backend, SaaS &amp; Infraestructura:</strong> Python 3.12, FastAPI, PostgreSQL, SQLAlchemy, Redis, Docker &amp; Docker Compose, Linux VPS (Hetzner), Caddy HTTPS, Git/GitHub.</li><li><strong>IA, Agentes &amp; Automatización:</strong> n8n, Multi-LLM &amp; RAG (Claude, OpenAI, Gemini, OpenRouter), MCP Servers, WhatsApp Cloud API (Meta v21.0), Webhooks, Mercado Pago &amp; Flow.</li><li><strong>Video IA &amp; Omnicanalidad:</strong> FFmpeg (Concat Demuxer &amp; Sidechain Ducking), Faster-Whisper, Meta Graph API, TikTok &amp; YouTube OAuth2, motores Auto-DM.</li><li><strong>Ciencia de Datos &amp; Front-End:</strong> SQL, Análisis Estadístico, Data Wrangling, Machine Learning / DNN, Power BI, Tableau, React 19, Vite, Tailwind CSS, Astro.</li><li><strong>Idiomas:</strong> Español (Nativo), Inglés (Conversacional), Portugués (Básico/Intermedio).</li>",
+                  exp0Title: "AI Automation Architect &amp; Full-Stack Builder | Productos Propios &amp; Freelance B2B", exp0Date: "2026 – Presente | Remoto (Chile / Internacional)", exp0List: "<li><strong>CoVet SaaS (Plataforma Clínica Veterinaria):</strong> Arquitectura multi-tenant en FastAPI + PostgreSQL + Docker, WhatsApp Cloud API v21.0 con triaje por especie, fichas SOAP con IA, firma digital + recetas PDF, Mercado Pago y backups cifrados AES-256.</li><li><strong>Sofía CRM Omnicanal (Self-Hosted IA):</strong> Backend FastAPI + React 19 + PostgreSQL/Redis con cerebro Multi-LLM con failover y tope mensual USD, base RAG (PDF/DOCX/XLSX), 4 plantillas de nicho en 1 clic, widget embebible y sandbox público /demo.</li><li><strong>Auto-Editor de Video 24/7 &amp; Social Studio:</strong> Pipeline autónomo en VPS Linux sin GPU (~80 MB RAM) con Faster-Whisper, zoom dinámico FFmpeg, sidechain audio ducking, publicación multired (IG/TikTok/YT/FB) y motor Auto-DM propio a $0.</li><li><strong>Sebastián Core (Multi-Agente &amp; MCP):</strong> Ecosistema 24/7 en Hetzner con memoria sincronizada en Obsidian, servidores MCP con autenticación HTTPS Bearer, cola HITL SQLite y monitoreo automatizado.</li>",
                   exp1Title: "Data Analyst & GenAI Automation Specialist | Freelance / Proyecto: Famores", exp1Date: "Marzo 2026 – Junio 2026 | Remoto", exp1List: "<li><strong>Arquitectura de Checkout y UX:</strong> Refactorización front-end e integración de pagos Flow.</li><li><strong>Automatización Operativa:</strong> Mensajería inteligente que inyecta modalidades de entrega/cobro.</li><li><strong>Estrategia de Datos:</strong> Optimización de UI para recolección NPS y estructuración de KPIs reales.</li><li><strong>Control de Versiones:</strong> Gestión de repositorios mediante ramificación para aislar entornos.</li>",
                   exp2Title: "Web Optimization Developer | Consultoría / Cliente: Lincoln Physiotherapies", exp2Date: "Mayo 2026 – Presente | Remoto", exp2List: "<li><strong>Optimización UI/UX Front-End:</strong> Auditoría visual y estandarización de componentes de servicio.</li><li><strong>Arquitectura Back-End (n8n):</strong> Captura automática de leads desde Amelia a Google Sheets vía Webhooks.</li><li><strong>Embudo de Ventas (Upsell):</strong> Flujo automatizado con correos personalizados y enlaces de pago directos.</li>",
                   exp3Title: "Practicante en Automatización y Análisis de Datos | Language Center Chile", exp3Date: "Marzo 2026 – Junio 2026 | Remoto", exp3Desc: "Desarrollo de automatizaciones básicas para optimizar procesos y gestión de proyectos con Discord/Google Classroom.",
@@ -1734,23 +1941,32 @@
                   repo_Portafolio_B2B: "Automatización y modelado 3D.", repo_Famores_App: "MVP Transaccional Famores - Landing Page en Astro con integración a Google Sheets.", repo_Famores: "Automatización y modelado 3D.", repo_Prueba_Redes_Neuronales: "Automatización y modelado 3D.", repo_Cnn_Escenarios_Naturales: "Clasificación de imágenes con TensorFlow."
             },
             en: { heroCta: "Book a Call", sectionTestimonials: "Testimonials",
+                  kpi1Desc: "Average manual workload saved (Lincoln Clinic Case)",
+                  kpi2Desc: "Increase in payment conversion (Famores Flow Case)",
+                  kpi3Desc: "SaaS, WhatsApp Cloud API, AI CRM & Video on Linux VPS",
                   menuAbout: "About me", menuWork: "Previous Work", menuServices: "Services", sectionWork: "Previous Work", sectionServices: "Services", tabProfile: "Professional Profile", tabSkills: "Skills and Technologies", tabExp: "Experience", tabEdu: "Education",
                   filterAll: "All", filterWeb: "Web & Management", filterData: "Data & Automations",
+                  cardCovetDesc: "Multi-tenant veterinary SaaS with official Meta WhatsApp Cloud API, smart species triage, AI SOAP medical records, signed PDF prescriptions, and Mercado Pago checkout.",
+                  cardSofiaDesc: "Self-hosted AI CRM with Multi-LLM failover (OpenRouter, Claude, OpenAI, Gemini), document RAG engine, 1-click niche templates, built-in booking, embeddable widget, and live sandbox.",
+                  cardVideoTitle: "24/7 AI Video Auto-Editor &amp; Social Studio",
+                  cardVideoDesc: "24/7 autonomous Linux VPS video pipeline (no GPU): edits Reels from Telegram using Faster-Whisper subtitles, FFmpeg dynamic zoom, sidechain ducking, 4-network publishing, and a $0 Auto-DM engine.",
                   cardLincolnDesc: "Web platform with Front-End integration and Back-End Architecture (n8n). Automatic lead capture, scheduling, and sales funnels for clinic.",
                   cardFamoresDesc: "Checkout Architecture, UX optimization, and Operational Automation. Flow payment gateway integration with smart WhatsApp messaging.",
                   cardPetDesc: "Internal/public website for veterinary clinic. Optimization of administrative processes, consultation value information management, and flow digitization.",
-                  srv1Title: "Task Automation (n8n)", srv1Desc: "I connect your day-to-day apps (like calendars and spreadsheets) so they work on their own. I eliminate manual data entry, saving hours of work and reducing the margin of error to zero.",
-                  srv2Title: "Billing and Follow-up Funnels", srv2Desc: "I design automated flows that trigger personalized emails to your clients. From the service summary to the direct payment link, reducing friction so you get paid faster.",
-                  srv3Title: "Data Structuring", srv3Desc: "My brain detects patterns and organizes information. I take messy databases and transform them using ruthless logic into clean, organized, ready-to-use systems.",
-                  srv4Title: "Clear Analysis and Reporting", srv4Desc: "I translate the accumulated data from your operation into simple visual reports. I give you the real scenario of your business so you can make evidence-based decisions, never on intuition again.",
-                  srv5Title: "Web Integration and Bookings", srv5Desc: "I configure and optimize booking platforms to capture clients automatically. I make information travel directly from the click on your website to your database without lifting a finger.",
-                  srv6Title: "Front-End UX Optimization", srv6Desc: "I audit and visually clean up your web platform. I eliminate friction in the purchasing process by standardizing steps, ensuring the client has a fast, clear journey focused on conversion.",
+                  srv1Title: "AI Automation &amp; Agents (n8n + MCP)", srv1Desc: "I connect your apps, APIs, and Linux VPS servers using n8n workflows, Docker, and 24/7 MCP AI agents — eliminating repetitive tasks without bloated SaaS subscriptions.",
+                  srv2Title: "WhatsApp Cloud API &amp; AI CRMs", srv2Desc: "I deploy official Meta WhatsApp Business bots and self-hosted RAG CRMs (like Sofía CRM & CoVet) that answer from your real documents, book appointments, and hand off to humans.",
+                  srv3Title: "Custom SaaS &amp; Payment Funnels", srv3Desc: "I build full-stack web platforms (FastAPI, PostgreSQL, React) with automated scheduling, digital signatures, signed PDFs, and Mercado Pago / Flow webhook reconciliation.",
+                  srv4Title: "AI Video Pipelines &amp; Auto-DM", srv4Desc: "I engineer autonomous vertical video editing pipelines (FFmpeg + Faster-Whisper), 4-network publishing workflows, and custom $0 comment-to-DM lead engines.",
+                  srv5Title: "Data Cleaning &amp; Structuring", srv5Desc: "I transform messy Excel sheets and scattered databases with Python and SQL into clean, auditable, duplicate-free systems ready for analytics and automation.",
+                  srv6Title: "Dashboards, Reporting &amp; Web UX", srv6Desc: "I turn operational data into clear visual KPIs (Power BI, Tableau, Python) and optimize web flows to cut friction and drive evidence-based decisions.",
                   cardPortafolioDesc: "Development of a personal web portfolio using an automated Python script to integrate the GitHub API dynamically without heavy frameworks.", csProblemPortafolio: "Need to create a professional portfolio to showcase data projects and automations, without relying on slow builders or hard-to-maintain static code.", csSolutionPortafolio: "Developed a web generator using Python (builder.py) that consumes the GitHub API to display public repositories and dynamically builds all HTML.", csResultPortafolio1: "Instant portfolio generation (Zero config)", csResultPortafolio2: "Automatic synchronization with GitHub API", csResultPortafolio3: "Maintainable and ultra-lightweight structure",
                   csProblemTitle: "The Challenge", csSolutionTitle: "The Solution", csResultTitle: "Impact / KPIs", csVisit: "Visit Site",
                   test1Desc: '"Automating our scheduling saved us almost 20 hours a week of manual management. The system runs itself."', test1Role: "n8n Automation & Booking",
                   test2Desc: '"The new checkout flow and automated WhatsApp reminders boosted our payment conversion rate by 30%."', test2Role: "UX Optimization & Payments",
-                  test3Desc: '"Completely organized our database and gave us real visibility into which consultations generate the most revenue."',                   tabPerfilDesc: "I specialize in data analysis and creating intelligent automations to simplify the daily routines of work teams. Coming from the management and services sector, I experienced firsthand how administrative clutter drains valuable time from a business. Because I perfectly understand these issues from the inside, I combine that practical perspective with tools like Python, SQL, n8n, and Cloud technologies. What I do is build smart solutions that eliminate repetitive tasks, so the team can make decisions based on real data and evidence rather than simple intuition. Today, I'm looking to join an innovative remote team that challenges me to keep growing as a professional while delivering real value.",
-                  tabAptitudesList: "<li><strong>Analysis & Data:</strong> Python, SQL, Statistical Analysis, Data Wrangling, Power BI, Tableau.</li><li><strong>Development & UX:</strong> Astro, JavaScript (Vanilla), CSS, GitHub (Version Control), Conversion Funnel Design (UI/UX).</li><li><strong>Artificial Intelligence:</strong> Natural Language Processing (NLP), Deep Neural Networks (DNN), Deep Learning.</li><li><strong>Automation & Cloud:</strong> n8n, Webhooks, LLM Integrations, Payment Gateways (Flow), Booking Systems (Amelia).</li><li><strong>Languages:</strong> Spanish (Native), English (Elementary), Portuguese (Basic/Intermediate).</li>",
+                  test3Desc: '"Completely organized our database and gave us real visibility into which consultations generate the most revenue."', test3Role: "Data Structuring",
+                  tabPerfilDesc: "I am a Data Scientist and AI Automation Architect designing and deploying production systems on Linux VPS and Docker: from multi-tenant veterinary SaaS platforms (CoVet) and self-hosted RAG AI CRMs (Sofía CRM) to autonomous 24/7 video editing pipelines (FFmpeg + Faster-Whisper) and multi-agent systems connected via MCP and n8n. Coming from operations and client management, I blend real-world business sense with practical engineering in Python, FastAPI, PostgreSQL, and Meta's official WhatsApp Cloud API. Today I help clinics, agencies, and businesses remotely (B2B, Fiverr & Upwork) remove manual bottlenecks with clean, auditable, client-owned systems.",
+                  tabAptitudesList: "<li><strong>Backend, SaaS &amp; Infrastructure:</strong> Python 3.12, FastAPI, PostgreSQL, SQLAlchemy, Redis, Docker &amp; Docker Compose, Linux VPS (Hetzner), Caddy HTTPS, Git/GitHub.</li><li><strong>AI, Agents &amp; Automation:</strong> n8n, Multi-LLM &amp; RAG (Claude, OpenAI, Gemini, OpenRouter), MCP Servers, WhatsApp Cloud API (Meta v21.0), Webhooks, Mercado Pago &amp; Flow.</li><li><strong>AI Video &amp; Omnichannel:</strong> FFmpeg (Concat Demuxer &amp; Sidechain Ducking), Faster-Whisper, Meta Graph API, TikTok &amp; YouTube OAuth2, custom Auto-DM engines.</li><li><strong>Data Science &amp; Front-End:</strong> SQL, Statistical Analysis, Data Wrangling, Machine Learning / DNN, Power BI, Tableau, React 19, Vite, Tailwind CSS, Astro.</li><li><strong>Languages:</strong> Spanish (Native), English (Conversational), Portuguese (Basic/Intermediate).</li>",
+                  exp0Title: "AI Automation Architect &amp; Full-Stack Builder | Own Products &amp; B2B Freelance", exp0Date: "2026 – Present | Remote (Chile / Worldwide)", exp0List: "<li><strong>CoVet SaaS (Veterinary Clinic Platform):</strong> Multi-tenant FastAPI + PostgreSQL + Docker architecture, WhatsApp Cloud API v21.0 species triage, AI SOAP clinical records, digital signatures & PDF prescriptions, Mercado Pago, and AES-256 encrypted backups.</li><li><strong>Sofía Omnichannel CRM (Self-Hosted AI):</strong> FastAPI + React 19 + PostgreSQL/Redis with Multi-LLM failover & monthly spend cap, document RAG (PDF/DOCX/XLSX), 1-click niche templates, embeddable widget, and live /demo sandbox.</li><li><strong>24/7 AI Video Auto-Editor &amp; Social Studio:</strong> Autonomous no-GPU Linux VPS pipeline (~80 MB RAM) using Faster-Whisper, FFmpeg dynamic zooms, sidechain audio ducking, 4-network publishing (IG/TikTok/YT/FB), and $0 Auto-DM engine.</li><li><strong>Sebastián Core (Multi-Agent &amp; MCP):</strong> 24/7 Hetzner orchestration system with Obsidian vault memory, HTTPS Bearer MCP servers, SQLite HITL approval queue, and automated server monitoring.</li>",
                   exp1Title: "Data Analyst & GenAI Automation Specialist | Freelance / Project: Famores", exp1Date: "March 2026 – June 2026 | Remote", exp1List: "<li><strong>Checkout Architecture & UX:</strong> Front-end refactoring and Flow payments integration.</li><li><strong>Operational Automation:</strong> Smart messaging injecting delivery/payment modalities.</li><li><strong>Data Strategy:</strong> UI optimization for NPS collection and structuring of real KPIs.</li><li><strong>Version Control:</strong> Repository management using branching to isolate environments.</li>",
                   exp2Title: "Web Optimization Developer | Consulting / Client: Lincoln Physiotherapies", exp2Date: "May 2026 – Present | Remote", exp2List: "<li><strong>Front-End UI/UX Optimization:</strong> Visual audit and standardization of service components.</li><li><strong>Back-End Architecture (n8n):</strong> Automatic lead capture from Amelia to Google Sheets via Webhooks.</li><li><strong>Sales Funnel (Upsell):</strong> Automated flow with personalized emails and direct payment links.</li>",
                   exp3Title: "Automation and Data Analysis Intern | Language Center Chile", exp3Date: "March 2026 – June 2026 | Remote", exp3Desc: "Development of basic automations to optimize processes and project management with Discord/Google Classroom.",
@@ -1762,6 +1978,9 @@
                   repo_Portafolio_B2B: "3D Modeling & Automation.", repo_Famores_App: "Famores Transactional MVP - Astro Landing Page with Google Sheets integration.", repo_Famores: "3D Modeling & Automation.", repo_Prueba_Redes_Neuronales: "3D Modeling & Automation.", repo_Cnn_Escenarios_Naturales: "Image Classification with TensorFlow."
             },
             pt: { heroCta: "Agendar Reunião", sectionTestimonials: "Depoimentos",
+                  kpi1Desc: "Economia média em gestão manual (Caso Clínica Lincoln)",
+                  kpi2Desc: "Aumento na conversão de pagamentos (Caso Famores Flow)",
+                  kpi3Desc: "SaaS, WhatsApp Cloud API, CRM IA e Vídeo em VPS Linux",
                   menuAbout: "Sobre mim", menuWork: "Trabalhos realizados", menuServices: "Serviços", sectionWork: "Trabalhos Realizados", sectionServices: "Serviços", tabProfile: "Perfil Profissional", tabSkills: "Habilidades e Tecnologias", tabExp: "Experiência", tabEdu: "Educação",
                   cardPortafolioDesc: "Desenvolvimento de um portfólio web pessoal usando um script automatizado em Python para integrar a API do GitHub dinamicamente sem frameworks pesados.", csProblemPortafolio: "Necessidade de criar um portfólio profissional para exibir projetos de dados e automações, sem depender de construtores lentos ou código estático difícil de manter.", csSolutionPortafolio: "Desenvolvimento de um gerador web usando Python (builder.py) que consome a API do GitHub para exibir repositórios públicos e constrói todo o HTML dinamicamente.", csResultPortafolio1: "Geração instantânea de portfólio (Zero config)", csResultPortafolio2: "Sincronização automática com GitHub API", csResultPortafolio3: "Estrutura sustentável e ultraleve",
                   csProblemTitle: "O Desafio", csSolutionTitle: "A Solução", csResultTitle: "Impacto / KPIs", csVisit: "Visitar Site",
@@ -1769,17 +1988,22 @@
                   test2Desc: '"O novo fluxo de checkout e os lembretes automáticos no WhatsApp aumentaram nossa conversão de pagamentos em 30%."', test2Role: "Otimização UX & Pagamentos",
                   test3Desc: '"Organizou nosso banco de dados por completo e nos deu visibilidade real sobre quais consultas geram mais receita."', test3Role: "Estruturação de Dados",
                   filterAll: "Todos", filterWeb: "Web & Gestão", filterData: "Data & Automations",
+                  cardCovetDesc: "Plataforma SaaS veterinária multi-tenant com WhatsApp Cloud API oficial da Meta, triagem inteligente por espécie, prontuários SOAP com IA, receitas PDF assinadas e Mercado Pago.",
+                  cardSofiaDesc: "CRM self-hosted com assistente IA Multi-LLM (OpenRouter, Claude, OpenAI, Gemini), base RAG de documentos, 4 modelos de nicho em 1 clique, agenda integrada, widget e sandbox ao vivo.",
+                  cardVideoTitle: "Auto-Editor de Vídeo IA &amp; Social Studio",
+                  cardVideoDesc: "Pipeline autônomo 24/7 em VPS Linux (sem GPU): edita Reels via Telegram com legendas Faster-Whisper, zoom dinâmico FFmpeg, sidechain ducking, publicação em 4 redes e motor Auto-DM próprio a $0.",
                   cardLincolnDesc: "Plataforma web com integração Front-End e Arquitetura Back-End (n8n). Captura automática de leads, agendamentos e funis de vendas para clínica.",
                   cardFamoresDesc: "Arquitetura de Checkout, otimização de UX e Automação Operacional. Integração do gateway de pagamento Flow com mensagens inteligentes no WhatsApp.",
                   cardPetDesc: "Site interno/público para clínica veterinária. Otimização de processos administrativos, gestão de informações de valor de consulta e digitalização de fluxos.",
-                  srv1Title: "Automação de Tarefas (n8n)", srv1Desc: "Conecto seus aplicativos do dia a dia (como agendas e planilhas) para que trabalhem sozinhos. Elimino a entrada manual de dados, economizando horas de trabalho e reduzindo a zero a margem de erro.",
-                  srv2Title: "Funis de Cobrança e Acompanhamento", srv2Desc: "Desenho fluxos automáticos que disparam e-mails personalizados para seus clientes. Desde o resumo do atendimento até o link de pagamento direto, reduzindo o atrito para você receber mais rápido.",
-                  srv3Title: "Estruturação de Dados", srv3Desc: "Meu cérebro detecta padrões e organiza a informação. Pego bancos de dados desordenados e os transformo usando lógica implacável em sistemas limpos e organizados, prontos para uso.",
-                  srv4Title: "Análises e Relatórios Claros", srv4Desc: "Traduzo as informações acumuladas da sua operação em relatórios visuais simples. Te entrego o cenário real do seu negócio para que tome decisões baseadas em evidências, e não na intuição.",
-                  srv5Title: "Integração Web e Reservas", srv5Desc: "Configuro e otimizo plataformas de agendamento para capturar clientes automaticamente. Faço a informação viajar diretamente do clique no site para seu banco de dados sem mover um dedo.",
-                  srv6Title: "Otimização de UX Front-End", srv6Desc: "Audito e limpo visualmente sua plataforma web. Elimino o atrito no processo de compra padronizando etapas, para que o cliente tenha uma jornada rápida, clara e focada em conversão.",
-                  tabPerfilDesc: "Dedico-me à análise de dados e à criação de automações inteligentes para simplificar o dia a dia das equipes de trabalho. Vindo do setor de gestão e serviços, vivenciei de perto como a desordem administrativa tira tempo valioso de um negócio. Como entendo perfeitamente esses problemas por dentro, combino essa visão prática com ferramentas como Python, SQL, n8n e tecnologias em nuvem. O que faço é criar soluções inteligentes que eliminam tarefas repetitivas, para que a equipe tome decisões baseadas em dados reais e evidências, em vez de simples intuições. Hoje, busco integrar-me a uma equipe inovadora de forma remota, que me desafie a continuar evoluindo como profissional enquanto agrego valor real.",
-                  tabAptitudesList: "<li><strong>Análise e Dados:</strong> Python, SQL, Análise Estatística, Limpeza de Dados (Data Wrangling), Power BI, Tableau.</li><li><strong>Desenvolvimento e UX:</strong> Astro, JavaScript (Vanilla), CSS, GitHub (Controle de versões), Design de funis de conversão (UI/UX).</li><li><strong>Inteligência Artificial:</strong> Processamento de Linguagem Natural (NLP), Redes Neurais Profundas (DNN), Aprendizado Profundo.</li><li><strong>Automação e Nuvem:</strong> n8n, Webhooks, Integrações de LLMs, Gateways de pagamento (Flow), Sistemas de reserva (Amelia).</li><li><strong>Idiomas:</strong> Espanhol (Nativo), Inglês (Elementar), Português (Básico/Intermediário).</li>",
+                  srv1Title: "Automação &amp; Agentes IA (n8n + MCP)", srv1Desc: "Conecto seus aplicativos, APIs e servidores Linux VPS com fluxos n8n, Docker e agentes IA via MCP 24/7. Elimino tarefas manuais sem depender de assinaturas caras.",
+                  srv2Title: "WhatsApp Cloud API &amp; CRMs com IA", srv2Desc: "Implanto assistentes oficiais no WhatsApp Business e CRMs self-hosted com base RAG (como Sofía CRM e CoVet) que respondem com seus documentos, agendam e transferem para humanos.",
+                  srv3Title: "SaaS Sob Medida &amp; Funis de Cobrança", srv3Desc: "Desenvolvo plataformas full-stack (FastAPI, PostgreSQL, React) com agendamentos, assinatura digital, geração de PDFs e gateways (Mercado Pago, Flow) com conciliação automática.",
+                  srv4Title: "Pipelines de Vídeo IA &amp; Auto-DM", srv4Desc: "Construo fluxos autônomos de edição de vídeo vertical (FFmpeg + Faster-Whisper), publicação em 4 redes sociais e motores próprios de resposta automática por comentários e DMs.",
+                  srv5Title: "Limpeza e Estruturação de Dados", srv5Desc: "Transformo planilhas Excel e bases desordenadas com Python e SQL em sistemas limpos, auditáveis e sem duplicados, prontos para relatórios e automações.",
+                  srv6Title: "Dashboards, Relatórios &amp; UX Web", srv6Desc: "Traduzo os dados da sua operação em KPIs claros (Power BI, Tableau, Python) e otimizo interfaces web para reduzir atrito e aumentar a conversão.",
+                  tabPerfilDesc: "Sou Data Scientist e Arquiteta de Automação com IA. Projeto e coloco produtos completos em produção em Linux VPS e Docker: desde plataformas SaaS clínicas multi-tenant (CoVet) e CRMs omnicanal self-hosted com RAG (Sofía CRM), até pipelines autônomos de edição de vídeo 24/7 (FFmpeg + Faster-Whisper) e sistemas multiagente conectados via MCP e n8n. Com experiência prática em gestão e serviços, uno visão de negócio à engenharia em Python, FastAPI, PostgreSQL e WhatsApp Cloud API oficial da Meta. Hoje ajudo clínicas, agências e empresas remotamente (B2B, Fiverr e Upwork) a eliminar gargalos operacionais com soluções próprias e auditáveis.",
+                  tabAptitudesList: "<li><strong>Backend, SaaS &amp; Infraestrutura:</strong> Python 3.12, FastAPI, PostgreSQL, SQLAlchemy, Redis, Docker &amp; Docker Compose, Linux VPS (Hetzner), Caddy HTTPS, Git/GitHub.</li><li><strong>IA, Agentes &amp; Automação:</strong> n8n, Multi-LLM &amp; RAG (Claude, OpenAI, Gemini, OpenRouter), MCP Servers, WhatsApp Cloud API (Meta v21.0), Webhooks, Mercado Pago &amp; Flow.</li><li><strong>Vídeo IA &amp; Omnicanalidade:</strong> FFmpeg (Concat Demuxer &amp; Sidechain Ducking), Faster-Whisper, Meta Graph API, TikTok &amp; YouTube OAuth2, motores Auto-DM.</li><li><strong>Ciência de Dados &amp; Front-End:</strong> SQL, Análise Estatística, Data Wrangling, Machine Learning / DNN, Power BI, Tableau, React 19, Vite, Tailwind CSS, Astro.</li><li><strong>Idiomas:</strong> Espanhol (Nativo), Inglês (Conversacional), Português (Básico/Intermediário).</li>",
+                  exp0Title: "AI Automation Architect &amp; Full-Stack Builder | Produtos Próprios &amp; Freelance B2B", exp0Date: "2026 – Presente | Remoto (Chile / Internacional)", exp0List: "<li><strong>CoVet SaaS (Plataforma Clínica Veterinária):</strong> Arquitetura multi-tenant em FastAPI + PostgreSQL + Docker, WhatsApp Cloud API v21.0 com triagem por espécie, prontuários SOAP com IA, assinatura digital + receitas PDF, Mercado Pago e backups criptografados AES-256.</li><li><strong>Sofía CRM Omnicanal (Self-Hosted IA):</strong> FastAPI + React 19 + PostgreSQL/Redis com cérebro Multi-LLM com failover e teto mensal USD, base RAG (PDF/DOCX/XLSX), 4 modelos de nicho em 1 clique, widget incorporável e sandbox público /demo.</li><li><strong>Auto-Editor de Vídeo 24/7 &amp; Social Studio:</strong> Pipeline autônomo em VPS Linux sem GPU (~80 MB RAM) com Faster-Whisper, zoom dinâmico FFmpeg, sidechain audio ducking, publicação em 4 redes (IG/TikTok/YT/FB) e motor Auto-DM próprio a $0.</li><li><strong>Sebastián Core (Multiagente &amp; MCP):</strong> Ecossistema 24/7 em Hetzner com memória sincronizada no Obsidian, servidores MCP com autenticação HTTPS Bearer, fila HITL SQLite e monitoramento automatizado.</li>",
                   exp1Title: "Data Analyst & GenAI Automation Specialist | Freelance / Projeto: Famores", exp1Date: "Março de 2026 – Junho de 2026 | Remoto", exp1List: "<li><strong>Arquitetura de Checkout e UX:</strong> Refatoração front-end e integração de pagamentos Flow.</li><li><strong>Automação Operacional:</strong> Mensagens inteligentes injetando modalidades de entrega/cobrança.</li><li><strong>Estratégia de Dados:</strong> Otimização da UI para coleta de NPS e estruturação de KPIs reais.</li><li><strong>Controle de Versões:</strong> Gestão de repositórios através de ramificações para isolar ambientes.</li>",
                   exp2Title: "Web Optimization Developer | Consultoria / Cliente: Lincoln Physiotherapies", exp2Date: "Maio de 2026 – Presente | Remoto", exp2List: "<li><strong>Otimização UI/UX Front-End:</strong> Auditoria visual e padronização de componentes de serviço.</li><li><strong>Arquitetura Back-End (n8n):</strong> Captura automática de leads do Amelia para Google Sheets via Webhooks.</li><li><strong>Funil de Vendas (Upsell):</strong> Fluxo automatizado com e-mails personalizados e links de pagamento diretos.</li>",
                   exp3Title: "Estagiária em Automação e Análise de Dados | Language Center Chile", exp3Date: "Março de 2026 – Junho de 2026 | Remoto", exp3Desc: "Desenvolvimento de automações básicas para otimizar processos e gestão de projetos com Discord/Google Classroom.",
@@ -1809,6 +2033,10 @@
                 let key = el.getAttribute('data-i18n');
                 if(i18n[currentLang][key]) el.innerHTML = i18n[currentLang][key];
             });
+            const csModal = document.getElementById('caseStudyModal');
+            if (csModal && csModal.style.display === 'block' && activeCaseStudyId) {
+                openCaseStudy(activeCaseStudyId);
+            }
         }
 
         document.addEventListener('DOMContentLoaded', () => {
@@ -1842,10 +2070,10 @@
                 window.skillsRadarChart = new Chart(ctx, {
                     type: 'radar',
                     data: {
-                        labels: ['Data Analysis', 'n8n Automation', 'SQL/Databases', 'Front-End UX', 'Python Dev'],
+                        labels: ['Python & FastAPI', 'AI & n8n Agents', 'SQL / PostgreSQL', 'Docker & VPS', 'Data & UX'],
                         datasets: [{
                             label: 'Skill Level',
-                            data: [90, 95, 85, 80, 88],
+                            data: [92, 95, 88, 86, 88],
                             backgroundColor: 'rgba(3, 105, 161, 0.18)',
                             borderColor: '#0369A1',
                             pointBackgroundColor: '#F59E0B',
@@ -1958,6 +2186,7 @@
                 : "tus canales digitales";
 
             // 3. Detectar la ACCIÓN / DOLOR principal con bordes de palabra estrictos (\b) para evitar falsos positivos
+            const isVideo = hasWord(/\b(video|videos|reel|reels|short|shorts|editar|edicion|subtitulo|subtitulos|grabo|grabar|publicar|contenido|youtube)\b/);
             const hasSocialChannel = isIG || isWA || isFB || isTelegram || isTikTok;
             const isTextChat = hasSocialChannel || (hasWord(/\b(mensaje|mensajes|dm|dms|chat|chats|comentario|comentarios)\b/) && !isPhoneCall);
             const isBooking = hasWord(/\b(reserva|reservas|reservar|cita|citas|agenda|agendar|agendamiento|turno|turnos|calendario|asistencia)\b/);
@@ -1969,8 +2198,30 @@
             let savings = "";
             let isCustomEvaluation = false;
 
+            // CASO VIDEO: Auto-Editor de Reels 24/7 + Publicación Multired + Auto-DM
+            if (isVideo) {
+                intro = `Editar videos verticales, subtitular y publicar en todas tus redes consume horas cada semana. Con un <strong>Pipeline de Video IA (Python + FFmpeg + Faster-Whisper)</strong> desplegado en tu propio VPS Linux (sin GPU), lo automatizamos así:`;
+                steps = [
+                    {
+                        num: "PASO 01 · ENVÍO DESDE TELEGRAM",
+                        title: "Subtítulos + Cortes + Zoom Automático",
+                        desc: `Envías el video crudo por Telegram y el pipeline transcribe con Faster-Whisper, agrega zoom dinámico 1.13x y nivela música de fondo (Sidechain Ducking) automáticamente.`
+                    },
+                    {
+                        num: "PASO 02 · PUBLICACIÓN EN 4 REDES",
+                        title: "Instagram, TikTok, YouTube Shorts & Facebook",
+                        desc: `Apruebas la vista previa en un panel propio y publicas en 1 clic en todas tus redes conectadas vía APIs oficiales (Meta Graph API + OAuth2).`
+                    },
+                    {
+                        num: "PASO 03 · MOTOR AUTO-DM PROPIO ($0)",
+                        title: "Comentarios → Leads en Piloto Automático",
+                        desc: `Cuando alguien comenta una palabra clave en tus Reels, el motor propio le responde y envía tu recurso o enlace de reserva por DM sin pagar herramientas mensuales.`
+                    }
+                ];
+                savings = "Arquitectura real en producción (~80 MB RAM en VPS Linux, sin GPU y $0 en licencias de edición/ManyChat).";
+            }
             // CASO ESPECIAL: Llamadas telefónicas / Voz
-            if (isPhoneCall) {
+            else if (isPhoneCall) {
                 intro = `Atender <strong>llamadas telefónicas</strong> todo el día interrumpe tu operación en <strong>${bizName}</strong>. Hoy existen dos formas muy efectivas de resolverlo con <strong>n8n + Automatización</strong> según tu presupuesto:`;
                 steps = [
                     {
@@ -2500,16 +2751,20 @@
            ========================================================================== */
         const cmdItems = [
             { label: "📅 Agendar Asesoría con Sasha (30 min · $15.000 CLP)", run: () => openBookingModal() },
-            { label: "✨ Ver Portada 3D Interactiva (Gran Sabio)", run: () => { if (window.replay3DPortal) window.replay3DPortal(); } },
-            { label: "🌗 Alternar Modo Claro / Modo Oscuro", run: () => toggleTheme() },
+            { label: "🐾 Caso de Estudio: CoVet SaaS (Plataforma Veterinaria + WhatsApp API)", run: () => openCaseStudy('covet') },
+            { label: "🤖 Caso de Estudio: Sofía CRM Omnicanal (Multi-LLM + RAG + Demo)", run: () => openCaseStudy('sofia') },
+            { label: "🎬 Caso de Estudio: Auto-Editor de Video IA & Social Studio (FFmpeg + Whisper)", run: () => openCaseStudy('editor_video') },
+            { label: "🚀 Probar Demo en Vivo: Sofía CRM Sandbox (/demo)", run: () => window.open('https://sofia.142.132.233.38.sslip.io/demo', '_blank', 'noopener') },
             { label: "🟢 Contratar Servicio Directo en Fiverr (WhatsApp AI, n8n, MCP, Datos)", run: () => window.open('https://www.fiverr.com/sashaalcala', '_blank', 'noopener') },
             { label: "⚡ Diagnosticar mi negocio con IA", run: () => document.getElementById('diagnostico-ia').scrollIntoView({behavior:'smooth'}) },
             { label: "🗂️ Ver Trabajos Realizados y Casos de Éxito", run: () => document.getElementById('trabajos').scrollIntoView({behavior:'smooth'}) },
             { label: "⚙️ Ver Servicios de Automatización y Datos", run: () => document.getElementById('servicios').scrollIntoView({behavior:'smooth'}) },
             { label: "👤 Abrir Perfil Profesional, Radar de Skills y CV", run: () => openAboutModal() },
+            { label: "✨ Ver Portada 3D Interactiva (Gran Sabio)", run: () => { if (window.replay3DPortal) window.replay3DPortal(); } },
+            { label: "🌗 Alternar Modo Claro / Modo Oscuro", run: () => toggleTheme() },
             { label: "🏥 Caso de Estudio: Clínica Lincoln (n8n)", run: () => openCaseStudy('lincoln') },
             { label: "💳 Caso de Estudio: Famores (Checkout Flow)", run: () => openCaseStudy('famores') },
-            { label: "🐾 Caso de Estudio: Pet Exotic (Datos)", run: () => openCaseStudy('petexotic') }
+            { label: "🩺 Caso de Estudio: Pet Exotic (Datos)", run: () => openCaseStudy('petexotic') }
         ];
 
         function openCommandPalette() {
@@ -2545,6 +2800,8 @@
                 else openCommandPalette();
             } else if (e.key === 'Escape') {
                 closeCommandPalette();
+                closeCaseStudyModal();
+                closeAboutModal();
             }
         });
 

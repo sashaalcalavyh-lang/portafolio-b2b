@@ -1,0 +1,17 @@
+# Sasha Alcalá — Data Scientist & AI Automation Specialist
+
+> Portafolio profesional de Sasha Alcalá (Chile). Especialista en Ciencia de Datos, Python, SQL, automatización de procesos con n8n, WhatsApp Cloud API oficial de Meta y sistemas multi-agente con IA.
+
+## Sitio Principal
+
+- [Portafolio Web](https://portafolio.142.132.233.38.sslip.io/): Vista interactiva con diagnóstico IA, casos de estudio B2B, proyectos de datos y agendamiento de asesoría.
+- [Diagnóstico Rápido IA](https://portafolio.142.132.233.38.sslip.io/#diagnostico-ia): Consultor interactivo para evaluar automatización en restaurantes, clínicas, e-commerce y gestión de datos.
+- [Trabajos Realizados](https://portafolio.142.132.233.38.sslip.io/#trabajos): Casos destacados (Lincoln Physiotherapies, Famores, Pet Exotic) y repositorios de Machine Learning, SQL y n8n.
+- [Servicios](https://portafolio.142.132.233.38.sslip.io/#servicios): Automatización con n8n, embudos de cobro, estructuración de datos, dashboards, integraciones web y UX.
+
+## Perfiles Oficiales
+
+- [LinkedIn](https://www.linkedin.com/in/sasha-alcala/): Trayectoria profesional y contacto B2B.
+- [Fiverr](https://www.fiverr.com/sashaalcala): Servicios empaquetados de WhatsApp Cloud API, n8n self-hosted en VPS Docker, MCP Servers y limpieza de datos en Python.
+- [Upwork](https://www.upwork.com/freelancers/~01e9ec50f455c8b3be): Perfil freelance internacional.
+- [GitHub](https://github.com/sashaalcalavyh-lang): Repositorios públicos de Data Science, Python y automatización.

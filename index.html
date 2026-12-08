@@ -9,6 +9,8 @@
     <meta name="author" content="Sasha Alcalá">
     <meta name="keywords" content="Data Scientist, AI Automation, Python, SQL, n8n, Automatización de Procesos, Portafolio Web">
     <link rel="canonical" href="https://portafolio.142.132.233.38.sslip.io/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" href="/favicon.ico" sizes="any">
     <meta property="og:title" content="Sasha Alcalá | Data & AI Automation">
     <meta property="og:description" content="Automatizo procesos operativos y diseño estrategias de datos para escalar negocios sin fricción.">
     <meta property="og:url" content="https://portafolio.142.132.233.38.sslip.io/">
@@ -62,8 +64,8 @@
             --bg-diag: radial-gradient(circle at top right, rgba(14, 165, 233, 0.08), #FFFFFF 76%);
             --bg-diag-out: #F8FAFC;
             --bg-marquee: #F1F5F9;
-            --slime-blue: #0284C7;
-            --slime-glow: rgba(2, 132, 199, 0.22);
+            --slime-blue: #0369A1;
+            --slime-glow: rgba(3, 105, 161, 0.22);
             --text-main: #0F172A;
             --text-heading: #0F172A;
             --text-muted: #475569;
@@ -72,9 +74,9 @@
             --accent-amber-bg: rgba(245, 158, 11, 0.11);
             --accent-amber-border: rgba(217, 119, 6, 0.35);
             --border-subtle: rgba(15, 23, 42, 0.10);
-            --border-accent: rgba(2, 132, 199, 0.22);
+            --border-accent: rgba(3, 105, 161, 0.26);
             --card-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
-            --card-shadow-hover: 0 14px 32px rgba(2, 132, 199, 0.14);
+            --card-shadow-hover: 0 14px 32px rgba(3, 105, 161, 0.16);
             --topbar-cta-text: #FFFFFF;
             --text-glow: none;
         }
@@ -112,19 +114,38 @@
         html { scroll-behavior: smooth; }
         body { font-family: 'Inter', system-ui, sans-serif; background: var(--bg-night); color: var(--text-main); display: flex; height: 100vh; overflow: hidden; transition: background-color 0.25s ease, color 0.25s ease; }
 
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
         /* Barra Lateral */
-        .sidebar { width: 25%; background: var(--bg-sidebar); padding: 3rem 2rem; display: flex; flex-direction: column; align-items: center; border-right: 1px solid var(--border-subtle); z-index: 10; transition: background-color 0.25s ease; }
+        .sidebar { width: 25%; background: var(--bg-sidebar); padding: 2.5rem 1.4rem; display: flex; flex-direction: column; align-items: center; border-right: 1px solid var(--border-subtle); z-index: 10; transition: background-color 0.25s ease; }
         .profile-pic { width: 140px; height: 140px; border-radius: 50%; border: 3px solid var(--slime-blue); box-shadow: 0 0 22px var(--slime-glow); object-fit: cover; object-position: center top; margin-bottom: 1.5rem; transition: transform 0.3s; background: #fff; }
         .profile-pic:hover { transform: scale(1.05); }
         .artist-name { font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem; text-align: center; color: var(--text-heading); }
         
         /* Redes Sociales (NUEVO) */
-        .social-icons { display: flex; gap: 0.65rem; flex-wrap: wrap; justify-content: center; margin-bottom: 3rem; }
-        .social-icons a { color: var(--slime-blue); display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; background: var(--bg-subtle); border-radius: 50%; border: 1px solid var(--border-accent); transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .social-icons { display: flex; gap: 0.45rem; flex-wrap: wrap; justify-content: center; margin-bottom: 2.5rem; }
+        .social-icons a { color: var(--slime-blue); display: flex; align-items: center; justify-content: center; width: 35px; height: 35px; background: var(--bg-subtle); border-radius: 50%; border: 1px solid var(--border-accent); transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
         .social-icons a:hover { color: #fff; background: var(--slime-blue); box-shadow: 0 0 15px var(--slime-glow); transform: translateY(-4px); }
         .social-icons a.calendar-icon { color: #000; background: #FBBF24; border-color: #FBBF24; }
         .social-icons a.calendar-icon:hover { background: #F59E0B; color: #000; box-shadow: 0 0 15px rgba(251, 191, 36, 0.6); transform: translateY(-4px); }
-        .social-icons svg { width: 18px; height: 18px; fill: currentColor; }
+        .social-icons svg { width: 17px; height: 17px; fill: currentColor; }
+
+        /* Tarjeta Nativa LinkedIn (sin scripts de terceros ni errores CORB/ORB) */
+        .li-native-card {
+            display: inline-flex; align-items: center; gap: 0.9rem; text-decoration: none; text-align: left;
+            background: var(--bg-surface); border: 1px solid var(--border-accent); border-radius: 14px;
+            padding: 0.85rem 1.2rem; box-shadow: var(--card-shadow); transition: transform 0.2s, border-color 0.2s;
+            max-width: 100%;
+        }
+        .li-native-card:hover { transform: translateY(-2px); border-color: var(--slime-blue); }
+        .li-native-card img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid var(--slime-blue); flex-shrink: 0; }
+        .li-native-meta { display: flex; flex-direction: column; gap: 0.1rem; }
+        .li-native-name { color: var(--text-heading); font-weight: 800; font-size: 0.95rem; }
+        .li-native-role { color: var(--text-muted); font-size: 0.78rem; }
+        .li-native-pill {
+            margin-left: 0.4rem; padding: 0.32rem 0.75rem; border-radius: 999px; font-size: 0.76rem; font-weight: 800;
+            background: #0A66C2; color: #FFFFFF; white-space: nowrap; flex-shrink: 0;
+        }
         
         /* Toggle Idioma */
         .lang-toggle { position: absolute; top: 1.5rem; right: 1.5rem; cursor: pointer; font-weight: bold; color: var(--text-muted); font-size: 0.9rem; z-index: 20; background: var(--bg-subtle); padding: 0.4rem 0.8rem; border-radius: 20px; border: 1px solid var(--border-accent); transition: all 0.3s; }
@@ -189,9 +210,9 @@
         .card:hover::before { opacity: 1; transform: scale(1.1); }
         .card:hover { transform: translateY(-6px) scale(1.01); border-color: var(--slime-blue); box-shadow: var(--card-shadow-hover); }
         .card > * { position: relative; z-index: 1; }
-        .card h2 { font-size: 1.35rem; color: var(--text-heading); margin-bottom: 0.8rem; text-shadow: var(--text-glow); transition: color 0.3s; }
+        .card h2, .card h3 { font-size: 1.35rem; color: var(--text-heading); margin-bottom: 0.8rem; text-shadow: var(--text-glow); transition: color 0.3s; }
         .card.featured-card { border-color: var(--accent-amber-border); }
-        .card.featured-card h2 { color: var(--accent-amber); }
+        .card.featured-card h2, .card.featured-card h3 { color: var(--accent-amber); }
         .card p { color: var(--text-muted); font-size: 0.9rem; line-height: 1.5; flex-grow: 1; margin-bottom: 1.5rem; }
         .card-footer { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
         .badge { background: var(--bg-subtle); color: var(--text-main); border: 1px solid var(--border-accent); padding: 0.4rem 0.9rem; border-radius: 50px; font-size: 0.78rem; font-weight: bold; transition: all 0.3s; }
@@ -290,43 +311,48 @@
 
         .sticky-topbar {
             position: sticky; top: 0; z-index: 60;
-            display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+            display: flex; align-items: center; justify-content: space-between; gap: 0.65rem;
             background: var(--bg-topbar); backdrop-filter: blur(14px);
             border: 1px solid var(--border-accent); border-radius: 14px;
-            padding: 0.65rem 1.25rem; margin-bottom: 2rem;
+            padding: 0.55rem 1rem; margin-bottom: 2rem;
             box-shadow: var(--card-shadow);
         }
         .topbar-search-btn {
-            display: inline-flex; align-items: center; gap: 0.75rem;
+            display: inline-flex; align-items: center; gap: 0.6rem; min-width: 0; flex: 1 1 auto; max-width: 340px;
             background: var(--bg-subtle); color: var(--text-muted);
             border: 1px solid var(--border-accent); border-radius: 10px;
-            padding: 0.45rem 0.9rem; cursor: pointer; font-size: 0.85rem; transition: all 0.2s;
+            padding: 0.45rem 0.85rem; cursor: pointer; font-size: 0.84rem; transition: all 0.2s;
         }
+        .topbar-search-btn > span:first-child { flex-shrink: 0; }
+        .topbar-search-btn .search-label-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
         .topbar-search-btn:hover { border-color: var(--slime-blue); color: var(--text-heading); }
         .topbar-search-btn kbd {
-            background: var(--bg-surface); border: 1px solid var(--border-subtle);
-            padding: 0.1rem 0.45rem; border-radius: 5px; font-family: monospace; font-size: 0.75rem; color: var(--accent-amber);
+            background: var(--bg-surface); border: 1px solid var(--border-subtle); flex-shrink: 0; white-space: nowrap;
+            padding: 0.1rem 0.45rem; border-radius: 5px; font-family: monospace; font-size: 0.74rem; color: var(--accent-amber);
         }
-        .topbar-right { display: flex; align-items: center; gap: 0.65rem; }
+        .topbar-right { display: flex; align-items: center; gap: 0.55rem; flex-shrink: 0; }
         .theme-toggle-btn {
-            display: inline-flex; align-items: center; gap: 0.4rem;
+            display: inline-flex; align-items: center; gap: 0.35rem; flex-shrink: 0;
             background: var(--bg-subtle); color: var(--text-main);
             border: 1px solid var(--border-accent); border-radius: 20px;
-            padding: 0.36rem 0.75rem; font-size: 0.8rem; font-weight: 700;
+            padding: 0.38rem 0.72rem; font-size: 0.8rem; font-weight: 700;
             cursor: pointer; transition: all 0.2s; white-space: nowrap;
         }
         .theme-toggle-btn:hover { border-color: var(--slime-blue); color: var(--slime-blue); }
         .topbar-lang {
-            display: inline-flex; align-items: center; gap: 0.35rem;
-            background: var(--bg-subtle); padding: 0.35rem 0.75rem; border-radius: 20px;
+            display: inline-flex; align-items: center; gap: 0.25rem; flex-shrink: 0; white-space: nowrap;
+            background: var(--bg-subtle); padding: 0.35rem 0.65rem; border-radius: 20px;
             border: 1px solid var(--border-accent); font-size: 0.82rem; font-weight: 700; color: var(--text-muted);
         }
-        .topbar-lang span { cursor: pointer; padding: 0.1rem 0.25rem; transition: color 0.2s; }
-        .topbar-lang span.active { color: var(--slime-blue); }
+        .topbar-lang .lang-btn {
+            background: none; border: none; font: inherit; color: inherit; cursor: pointer;
+            padding: 0.1rem 0.28rem; transition: color 0.2s; white-space: nowrap; border-radius: 6px;
+        }
+        .topbar-lang .lang-btn.active { color: var(--slime-blue); }
         .topbar-cta {
-            background: linear-gradient(135deg, var(--slime-blue), #2563EB); color: var(--topbar-cta-text);
-            font-weight: 800; font-size: 0.85rem; padding: 0.5rem 1.15rem; border-radius: 50px;
-            text-decoration: none; box-shadow: 0 4px 14px var(--slime-glow); transition: all 0.25s; white-space: nowrap;
+            background: linear-gradient(135deg, var(--slime-blue), #1D4ED8); color: var(--topbar-cta-text);
+            font-weight: 800; font-size: 0.84rem; padding: 0.52rem 1.05rem; border-radius: 50px;
+            text-decoration: none; box-shadow: 0 4px 14px var(--slime-glow); transition: all 0.25s; white-space: nowrap; flex-shrink: 0;
         }
         [data-theme="dark"] .topbar-cta { background: linear-gradient(135deg, var(--slime-blue), #3B82F6); }
         .topbar-cta:hover { transform: translateY(-2px); box-shadow: 0 6px 20px var(--slime-glow); }
@@ -357,7 +383,7 @@
             color: var(--accent-amber); background: var(--accent-amber-bg); border: 1px solid var(--accent-amber-border);
             padding: 0.25rem 0.75rem; border-radius: 50px; margin-bottom: 0.6rem; text-transform: uppercase;
         }
-        .ai-diag-header h3 { font-size: 1.55rem; color: var(--text-heading); margin-bottom: 0.35rem; }
+        .ai-diag-header h2, .ai-diag-header h3 { font-size: 1.55rem; color: var(--text-heading); margin-bottom: 0.35rem; }
         .ai-diag-header p { color: var(--text-muted); font-size: 0.92rem; }
 
         .ai-examples-row {
@@ -598,16 +624,16 @@
                 overflow-y: visible !important;
                 flex-direction: column;
             }
-            /* Header de perfil compacto en 1 sola fila */
+            /* Header de perfil limpio en móvil sin solapamientos */
             .sidebar {
                 width: 100% !important;
                 height: auto !important;
                 padding: 0.85rem 1rem !important;
                 flex-direction: row !important;
-                flex-wrap: nowrap !important;
+                flex-wrap: wrap !important;
                 justify-content: space-between !important;
                 align-items: center !important;
-                gap: 0.75rem !important;
+                gap: 0.65rem !important;
                 border-right: none !important;
                 border-bottom: 1px solid rgba(56, 189, 248, 0.14) !important;
             }
@@ -616,6 +642,7 @@
                 align-items: center;
                 gap: 0.7rem;
                 min-width: 0;
+                flex: 1 1 100%;
             }
             .profile-pic {
                 width: 46px !important;
@@ -632,20 +659,21 @@
             }
             .mobile-role-sub {
                 display: block;
-                font-size: 0.7rem;
+                font-size: 0.74rem;
                 color: var(--slime-blue);
                 font-weight: 600;
                 margin-top: 0.1rem;
             }
             .social-icons {
                 margin-bottom: 0 !important;
-                width: auto !important;
+                width: 100% !important;
                 flex-wrap: nowrap !important;
-                gap: 0.4rem !important;
+                justify-content: flex-start !important;
+                gap: 0.45rem !important;
             }
             .social-icons a {
-                width: 32px !important;
-                height: 32px !important;
+                width: 34px !important;
+                height: 34px !important;
             }
             .social-icons a.calendar-icon { display: none !important; }
             .social-icons svg { width: 15px !important; height: 15px !important; }
@@ -659,44 +687,50 @@
                 padding: 0.85rem 1rem calc(5.2rem + env(safe-area-inset-bottom)) !important;
             }
 
-            /* Barra superior fija compacta */
+            /* Barra superior fija compacta en 1 sola fila limpia */
             .sticky-topbar {
                 top: 0.45rem;
-                padding: 0.45rem 0.7rem;
+                padding: 0.45rem 0.65rem;
                 margin-bottom: 1rem;
                 border-radius: 12px;
-                gap: 0.5rem;
-                flex-wrap: wrap;
+                gap: 0.45rem;
+                flex-wrap: nowrap;
+                justify-content: space-between;
             }
             .topbar-search-btn {
-                flex: 1 1 100%;
+                flex: 0 0 auto;
+                width: 38px;
+                min-width: 38px;
                 justify-content: center;
-                padding: 0.42rem 0.65rem;
+                padding: 0;
                 min-height: 38px;
             }
             .topbar-right {
-                flex: 1 1 100%;
-                justify-content: space-between;
-                flex-wrap: wrap;
+                flex: 1 1 auto;
+                justify-content: flex-end;
+                flex-wrap: nowrap;
+                gap: 0.4rem;
             }
-            .topbar-search-btn span, .topbar-search-btn kbd { display: none; }
-            .topbar-right { gap: 0.4rem; }
+            .topbar-search-btn .search-label-text {
+                position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+                overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+            }
+            .topbar-search-btn kbd { display: none; }
             .theme-toggle-btn {
                 padding: 0.35rem 0.6rem;
                 min-height: 36px;
                 font-size: 0.82rem;
             }
-            .theme-toggle-btn .theme-label-text { display: none; }
+            .theme-toggle-btn .theme-label-text {
+                position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+                overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+            }
             .topbar-lang {
-                padding: 0.3rem 0.5rem;
-                font-size: 0.74rem;
+                padding: 0.32rem 0.55rem;
+                font-size: 0.76rem;
             }
             .topbar-cta {
-                padding: 0.48rem 0.9rem;
-                font-size: 0.78rem;
-                min-height: 38px;
-                display: inline-flex;
-                align-items: center;
+                display: none !important;
             }
 
             /* Hero optimizado para pantallas móviles */
@@ -751,11 +785,12 @@
                 border-radius: 12px !important;
                 text-align: center;
             }
-            .kpi-num { font-size: 1.15rem !important; }
+            .kpi-num { font-size: clamp(0.92rem, 3.4vw, 1.12rem) !important; line-height: 1.15; }
+            .kpi-num span { font-size: 0.78em; display: inline-block; }
             .kpi-desc {
                 font-size: 0.68rem !important;
                 line-height: 1.25 !important;
-                margin-top: 0.2rem !important;
+                margin-top: 0.25rem !important;
             }
 
             /* Diagnóstico IA táctil (chips deslizables en 1 fila y sin auto-zoom iOS) */
@@ -764,7 +799,7 @@
                 margin-bottom: 2.2rem !important;
                 border-radius: 18px !important;
             }
-            .ai-diag-header h3 { font-size: 1.22rem !important; line-height: 1.3; }
+            .ai-diag-header h2, .ai-diag-header h3 { font-size: 1.22rem !important; line-height: 1.3; }
             .ai-diag-header p { font-size: 0.84rem !important; line-height: 1.45; }
             .ai-examples-row {
                 flex-wrap: nowrap !important;
@@ -818,7 +853,7 @@
             .filter-btn { flex-shrink: 0; padding: 0.45rem 1rem; font-size: 0.82rem; }
             .bento-grid, .services-grid { gap: 1rem; grid-template-columns: 1fr; }
             .card { padding: 1.35rem; border-radius: 16px; }
-            .card h2 { font-size: 1.2rem; }
+            .card h2, .card h3 { font-size: 1.2rem; }
             .services-section { margin-top: 3rem; }
             .service-card {
                 padding: 1.25rem !important;
@@ -1034,46 +1069,41 @@
         }
 
         /* ==========================================================================
-           HARDENING RESPONSIVE: evitar desbordes y texto cortado en móvil
+           HARDENING RESPONSIVE: evitar desbordes y texto cortado sin romper botones
            ========================================================================== */
         html { overflow-x: clip; }
         body { max-width: 100%; }
         img, video, canvas, svg, iframe { max-width: 100%; height: auto; }
         .typing-text { max-width: 100%; }
-        .main-area, .hero-section, .card, .service-card, .kpi-box, .ai-diag-card, .ai-step-card {
-            overflow-wrap: anywhere;
-            word-break: break-word;
+        .card p, .service-content p, .kpi-desc, .ai-diag-card p, .ai-step-card p {
+            overflow-wrap: break-word;
         }
         .card, .service-card, .kpi-box, .ai-step-card {
             min-width: 0;
-            overflow-wrap: anywhere;
         }
         .kpi-strip { min-width: 0; }
-        .topbar-cta { white-space: normal; text-align: center; }
         .ai-example-chip, .filter-btn, .badge { white-space: normal; }
         @media (max-width: 900px) {
-            .hero-title, .hero-title span { overflow-wrap: anywhere; }
+            .hero-title, .hero-title span { overflow-wrap: break-word; }
             .typing-text { font-size: clamp(0.72rem, 3.2vw, 0.9rem) !important; }
-            .kpi-num { white-space: nowrap; }
-            .kpi-desc { overflow-wrap: anywhere; }
+            .kpi-num { white-space: normal !important; }
+            .kpi-desc { overflow-wrap: break-word; }
         }
         @media (max-width: 480px) {
             .kpi-strip { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
-            .topbar-right { flex-wrap: wrap; justify-content: flex-end; }
         }
     </style>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
 </head>
 <body>
     <aside class="sidebar" aria-label="Perfil y Navegación">
-        <div class="lang-toggle">
-            <span id="lang-es" class="active" onclick="toggleLang('es')">ES</span> / <span id="lang-en" onclick="toggleLang('en')">EN</span> / <span id="lang-pt" onclick="toggleLang('pt')">PT</span>
-        </div>
         <div class="sidebar-brand-group">
-            <img src="public/perfil-sasha.jpg" alt="Sasha Alcalá" class="profile-pic">
+            <picture>
+                <source srcset="public/perfil-sasha.webp" type="image/webp">
+                <img src="public/perfil-sasha.jpg" alt="Sasha Alcalá" class="profile-pic" width="140" height="140" decoding="async" fetchpriority="high">
+            </picture>
             <div>
-                <h2 class="artist-name">Sasha Alcalá</h2>
+                <p class="artist-name">Sasha Alcalá</p>
                 <span class="mobile-role-sub">Data Scientist & AI Automation</span>
             </div>
         </div>
@@ -1110,23 +1140,21 @@
     <main class="main-area" role="main">
         <!-- BARRA SUPERIOR FIJA (SIEMPRE VISIBLE AL BAJAR) -->
         <header class="sticky-topbar" aria-label="Barra de acciones rápidas">
-            <button class="topbar-search-btn" onclick="openCommandPalette()">
-                🔍 <span>Buscar proyecto, servicio o acción...</span>
+            <button type="button" class="topbar-search-btn" onclick="openCommandPalette()" title="Buscar proyecto, servicio o acción">
+                <span aria-hidden="true">🔍</span> <span class="search-label-text">Buscar proyecto, servicio o acción...</span>
                 <kbd>Ctrl + K</kbd>
             </button>
             <div class="topbar-right">
-                <button type="button" class="theme-toggle-btn" onclick="if(window.replay3DPortal) window.replay3DPortal()" title="Ver Portada 3D" aria-label="Ver Portada 3D">
-                    <span>✨</span>
-                    <span class="theme-label-text">3D</span>
+                <button type="button" class="theme-toggle-btn" onclick="if(window.replay3DPortal) window.replay3DPortal()" title="Ver Portada 3D">
+                    <span aria-hidden="true">✨</span>
+                    <span class="sr-only">Ver Portada </span><span class="theme-label-text">3D</span>
                 </button>
-                <button id="theme-toggle-btn" type="button" class="theme-toggle-btn" onclick="toggleTheme()" aria-label="Cambiar entre modo claro y oscuro">
-                    <span id="theme-icon">🌙</span>
+                <button id="theme-toggle-btn" type="button" class="theme-toggle-btn" onclick="toggleTheme()" title="Cambiar entre modo claro y oscuro" aria-pressed="false">
+                    <span id="theme-icon" aria-hidden="true">🌙</span>
                     <span id="theme-label" class="theme-label-text">Modo Oscuro</span>
                 </button>
-                <div class="topbar-lang" aria-label="Selector de idioma">
-                    <span id="lang-es" class="active" onclick="toggleLang('es')">ES</span> /
-                    <span id="lang-en" onclick="toggleLang('en')">EN</span> /
-                    <span id="lang-pt" onclick="toggleLang('pt')">PT</span>
+                <div class="topbar-lang" role="group" aria-label="Selector de idioma">
+                    <button type="button" id="lang-es" class="lang-btn active" aria-pressed="true" onclick="toggleLang('es')">ES</button><span aria-hidden="true">/</span><button type="button" id="lang-en" class="lang-btn" aria-pressed="false" onclick="toggleLang('en')">EN</button><span aria-hidden="true">/</span><button type="button" id="lang-pt" class="lang-btn" aria-pressed="false" onclick="toggleLang('pt')">PT</button>
                 </div>
                 <a href="#" onclick="openBookingModal(event)" class="topbar-cta" data-i18n="heroCta">
                     Agendar Asesoría
@@ -1169,7 +1197,7 @@
         <section id="diagnostico-ia" class="ai-diag-card reveal" aria-label="Diagnóstico Rápido con IA">
             <div class="ai-diag-header">
                 <span class="ai-diag-tag">⚡ Consultor de Automatización IA</span>
-                <h3>¿Qué tarea manual te quita tiempo hoy en tu negocio?</h3>
+                <h2>¿Qué tarea manual te quita tiempo hoy en tu negocio?</h2>
                 <p>Cuéntame tu rubro y tu cuello de botella (ej. responder WhatsApp, agendar citas, cobrar, ordenar planillas Excel) y te mostraré cómo lo automatizaría paso a paso.</p>
             </div>
 
@@ -1197,17 +1225,17 @@
         </div>
 
         <section id="trabajos" style="padding-top:2rem; margin-top:-2rem;" aria-labelledby="work-title">
-        <h3 id="work-title" class="section-title reveal" data-i18n="sectionWork">Trabajos Realizados</h3>
+        <h2 id="work-title" class="section-title reveal" data-i18n="sectionWork">Trabajos Realizados</h2>
         <div class="filter-container reveal" role="group" aria-label="Filtros de proyectos">
-            <button class="filter-btn active" onclick="filterProjects('all')" data-i18n="filterAll">Todos</button>
-            <button class="filter-btn" onclick="filterProjects('web')" data-i18n="filterWeb">Web & Gestión</button>
-            <button class="filter-btn" onclick="filterProjects('data')" data-i18n="filterData">Data & Automations</button>
+            <button type="button" class="filter-btn active" onclick="filterProjects('all', event)" data-i18n="filterAll">Todos</button>
+            <button type="button" class="filter-btn" onclick="filterProjects('web', event)" data-i18n="filterWeb">Web & Gestión</button>
+            <button type="button" class="filter-btn" onclick="filterProjects('data', event)" data-i18n="filterData">Data & Automations</button>
         </div>
         <div class="bento-grid">
             
             <!-- Proyectos Principales (Webs) -->
-            <a href="#" onclick="openCaseStudy('lincoln', event)" class="card featured-card reveal" data-category="web" role="article">
-                <h2>Lincoln Physiotherapies</h2>
+            <a href="#trabajos" onclick="openCaseStudy('lincoln', event)" class="card featured-card reveal" data-category="web">
+                <h3>Lincoln Physiotherapies</h3>
                 <p data-i18n="cardLincolnDesc">Plataforma web con integración Front-End y Arquitectura Back-End (n8n). Captura de leads automática, agendamientos y embudos de ventas para clínica.</p>
                 <div class="card-footer">
                     <span class="badge badge-featured">Web & n8n</span>
@@ -1215,8 +1243,8 @@
                 </div>
             </a>
             
-            <a href="#" onclick="openCaseStudy('famores', event)" class="card featured-card reveal" data-category="web" role="article">
-                <h2>Famores</h2>
+            <a href="#trabajos" onclick="openCaseStudy('famores', event)" class="card featured-card reveal" data-category="web">
+                <h3>Famores</h3>
                 <p data-i18n="cardFamoresDesc">Arquitectura de Checkout, optimización de UX y Automatización Operativa. Integración de pasarelas de pago Flow con mensajería inteligente por WhatsApp.</p>
                 <div class="card-footer">
                     <span class="badge badge-featured">Checkout & Flow</span>
@@ -1224,8 +1252,8 @@
                 </div>
             </a>
             
-            <a href="#" onclick="openCaseStudy('petexotic', event)" class="card featured-card reveal" data-category="web" role="article">
-                <h2>Pet Exotic</h2>
+            <a href="#trabajos" onclick="openCaseStudy('petexotic', event)" class="card featured-card reveal" data-category="web">
+                <h3>Pet Exotic</h3>
                 <p data-i18n="cardPetDesc">Sitio web interno/público para clínica veterinaria. Optimización de procesos administrativos, gestión de información de valor de consultas y digitalización de flujos.</p>
                 <div class="card-footer">
                     <span class="badge badge-featured">Web & Gestión</span>
@@ -1233,8 +1261,8 @@
                 </div>
             </a>
             
-            <a href="#" onclick="openCaseStudy('portafolio', event)" class="card featured-card reveal" data-category="web" role="article">
-                <h2>Portafolio B2B</h2>
+            <a href="#trabajos" onclick="openCaseStudy('portafolio', event)" class="card featured-card reveal" data-category="web">
+                <h3>Portafolio B2B</h3>
                 <p data-i18n="cardPortafolioDesc">Desarrollo de un portafolio web personal utilizando un script automatizado en Python para integrar la API de GitHub dinámicamente sin frameworks pesados.</p>
                 <div class="card-footer">
                     <span class="badge badge-featured">Python & API Fetching</span>
@@ -1242,122 +1270,123 @@
                 </div>
             </a>
 
-            <a href="https://github.com/sashaalcalavyh-lang/portafolio-b2b" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="web" role="article">
-                <h2>Portafolio B2B</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/portafolio-b2b" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="web">
+                <h3>Portafolio B2B</h3>
                 <p data-i18n="repo_Portafolio_B2B">Automatización y modelado 3D.</p>
                 <div class="card-footer">
                     <span class="badge">HTML</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/famores-app" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="web" role="article">
-                <h2>Famores App</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/famores-app" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="web">
+                <h3>Famores App</h3>
                 <p data-i18n="repo_Famores_App">MVP Transaccional Famores - Landing Page en Astro con integración a Google Sheets</p>
                 <div class="card-footer">
                     <span class="badge">Astro</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/famores" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="web" role="article">
-                <h2>Famores</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/famores" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="web">
+                <h3>Famores</h3>
                 <p data-i18n="repo_Famores">Automatización y modelado 3D.</p>
                 <div class="card-footer">
                     <span class="badge">HTML</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/prueba-redes-neuronales" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data" role="article">
-                <h2>Prueba Redes Neuronales</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/prueba-redes-neuronales" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data">
+                <h3>Prueba Redes Neuronales</h3>
                 <p data-i18n="repo_Prueba_Redes_Neuronales">Automatización y modelado 3D.</p>
                 <div class="card-footer">
                     <span class="badge">Jupyter Notebook</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/cnn-escenarios-naturales" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data" role="article">
-                <h2>Cnn Escenarios Naturales</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/cnn-escenarios-naturales" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data">
+                <h3>Cnn Escenarios Naturales</h3>
                 <p data-i18n="repo_Cnn_Escenarios_Naturales">Clasificación de imágenes con TensorFlow</p>
                 <div class="card-footer">
                     <span class="badge">Jupyter Notebook</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/prediccion-cancelacion-hotel" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data" role="article">
-                <h2>Prediccion Cancelacion Hotel</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/prediccion-cancelacion-hotel" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data">
+                <h3>Prediccion Cancelacion Hotel</h3>
                 <p data-i18n="repo_Prediccion_Cancelacion_Hotel">Automatización y modelado 3D.</p>
                 <div class="card-footer">
                     <span class="badge">Jupyter Notebook</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/blood-disease-prediction-ml" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data" role="article">
-                <h2>Blood Disease Prediction Ml</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/blood-disease-prediction-ml" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data">
+                <h3>Blood Disease Prediction Ml</h3>
                 <p data-i18n="repo_Blood_Disease_Prediction_Ml">Machine learning project to predict liver disease using blood biomarkers. Includes data cleaning, EDA, Elastic Net, XGBoost, hyperparameter tuning and model comparison.</p>
                 <div class="card-footer">
                     <span class="badge">Jupyter Notebook</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/customer-churn-neural-network-analysis" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data" role="article">
-                <h2>Customer Churn Neural Network Analysis</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/customer-churn-neural-network-analysis" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data">
+                <h3>Customer Churn Neural Network Analysis</h3>
                 <p data-i18n="repo_Customer_Churn_Neural_Network_Analysis">Customer churn prediction project using Random Forest feature selection and Neural Networks.</p>
                 <div class="card-footer">
                     <span class="badge">Jupyter Notebook</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/desafio-cardiopatia-ensambles" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data" role="article">
-                <h2>Desafio Cardiopatia Ensambles</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/desafio-cardiopatia-ensambles" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data">
+                <h3>Desafio Cardiopatia Ensambles</h3>
                 <p data-i18n="repo_Desafio_Cardiopatia_Ensambles">Machine Learning project for heart disease prediction using AdaBoost, Gradient Boosting and XGBoost.</p>
                 <div class="card-footer">
                     <span class="badge">Jupyter Notebook</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/customer-churn-prediction" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data" role="article">
-                <h2>Customer Churn Prediction</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/customer-churn-prediction" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data">
+                <h3>Customer Churn Prediction</h3>
                 <p data-i18n="repo_Customer_Churn_Prediction">Machine Learning project to predict telecom customer churn using Decision Trees, Bagging, Random Forest, SMOTE, GridSearchCV and ROC/AUC analysis.</p>
                 <div class="card-footer">
                     <span class="badge">Jupyter Notebook</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/listacontailwindcss" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="web" role="article">
-                <h2>Listacontailwindcss</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/listacontailwindcss" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="web">
+                <h3>Listacontailwindcss</h3>
                 <p data-i18n="repo_Listacontailwindcss">Lista de parctica con tailwind css</p>
                 <div class="card-footer">
                     <span class="badge">HTML</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/Bot-en-Telegram-con-un-flujo-b-sico" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data" role="article">
-                <h2>Bot En Telegram Con Un Flujo B Sico</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/Bot-en-Telegram-con-un-flujo-b-sico" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data">
+                <h3>Bot En Telegram Con Un Flujo B Sico</h3>
                 <p data-i18n="repo_Bot_En_Telegram_Con_Un_Flujo_B_Sico">Workflow en n8n que conecta Telegram Bot API para responder comandos personalizados, usando nodos IF, Switch y Date & Time, con manejo de errores y respuestas automatizadas.</p>
                 <div class="card-footer">
                     <span class="badge">Multi</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/formulario-n8n" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="web" role="article">
-                <h2>Formulario N8N</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/formulario-n8n" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="web">
+                <h3>Formulario N8N</h3>
                 <p data-i18n="repo_Formulario_N8N">Formulario HTML conectado a n8n con webhook, validación IF, almacenamiento en Google Sheets y envío de email.</p>
                 <div class="card-footer">
                     <span class="badge">HTML</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
-            <a href="https://github.com/sashaalcalavyh-lang/introduccion-machine-learning" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data" role="article">
-                <h2>Introduccion Machine Learning</h2>
+            <a href="https://github.com/sashaalcalavyh-lang/introduccion-machine-learning" target="_blank" rel="noopener noreferrer" class="card reveal" data-category="data">
+                <h3>Introduccion Machine Learning</h3>
                 <p data-i18n="repo_Introduccion_Machine_Learning">Automatización y modelado 3D.</p>
                 <div class="card-footer">
                     <span class="badge">Jupyter Notebook</span>
                     <span class="badge">★ 0</span>
                 </div>
             </a>
+        </div>
         </section>
 
         <section id="servicios" class="services-section" aria-labelledby="services-title">
-            <h3 id="services-title" class="section-title reveal" data-i18n="sectionServices">Servicios</h3>
+            <h2 id="services-title" class="section-title reveal" data-i18n="sectionServices">Servicios</h2>
             <div class="services-grid">
                 
                 <div class="service-card reveal">
@@ -1421,16 +1450,16 @@
                 </div>
 
             </div>
-        </div>
+        </section>
 
         <section id="testimonios" class="services-section" style="margin-top: 4rem;" aria-labelledby="testimonials-title">
-            <h3 id="testimonials-title" class="section-title reveal" data-i18n="sectionTestimonials">Testimonios</h3>
+            <h2 id="testimonials-title" class="section-title reveal" data-i18n="sectionTestimonials">Testimonios</h2>
             <div class="services-grid">
                 
                 <div class="service-card reveal" style="border-color: var(--accent-amber-border);">
                     <div class="service-content">
                         <p style="font-style: italic; color: var(--text-main);" data-i18n="test1Desc">"La automatización de nuestros agendamientos nos ahorró casi 20 horas semanales de gestión manual. El sistema funciona solo."</p>
-                        <h4 style="color: var(--slime-blue); margin-top: 1rem;">- Clínica Lincoln</h4>
+                        <h3 style="color: var(--slime-blue); margin-top: 1rem; font-size: 1rem;">- Clínica Lincoln</h3>
                         <span style="font-size: 0.8rem; color: var(--text-muted);" data-i18n="test1Role">Automatización n8n & Reservas</span>
                     </div>
                 </div>
@@ -1438,7 +1467,7 @@
                 <div class="service-card reveal" style="border-color: var(--accent-amber-border);">
                     <div class="service-content">
                         <p style="font-style: italic; color: var(--text-main);" data-i18n="test2Desc">"El nuevo flujo de checkout y los recordatorios automáticos por WhatsApp aumentaron nuestra conversión de pagos un 30%."</p>
-                        <h4 style="color: var(--slime-blue); margin-top: 1rem;">- Famores</h4>
+                        <h3 style="color: var(--slime-blue); margin-top: 1rem; font-size: 1rem;">- Famores</h3>
                         <span style="font-size: 0.8rem; color: var(--text-muted);" data-i18n="test2Role">Optimización UX & Pagos</span>
                     </div>
                 </div>
@@ -1446,7 +1475,7 @@
                 <div class="service-card reveal" style="border-color: var(--accent-amber-border);">
                     <div class="service-content">
                         <p style="font-style: italic; color: var(--text-main);" data-i18n="test3Desc">"Organizó nuestra base de datos por completo y nos entregó visibilidad real sobre qué consultas generan más ingresos."</p>
-                        <h4 style="color: var(--slime-blue); margin-top: 1rem;">- Pet Exotic</h4>
+                        <h3 style="color: var(--slime-blue); margin-top: 1rem; font-size: 1rem;">- Pet Exotic</h3>
                         <span style="font-size: 0.8rem; color: var(--text-muted);" data-i18n="test3Role">Estructuración de Datos</span>
                     </div>
                 </div>
@@ -1455,9 +1484,17 @@
         </section>
 
         <footer style="margin-top: 5rem; padding-top: 2rem; border-top: 1px solid var(--border-subtle); display: flex; flex-direction: column; align-items: center; gap: 1.5rem; text-align: center;">
-            <div class="badge-base LI-profile-badge" data-locale="es_ES" data-size="medium" data-theme="light" data-type="VERTICAL" data-vanity="sasha-alcala" data-version="v1">
-                <a class="badge-base__link LI-simple-link" href="https://cl.linkedin.com/in/sasha-alcala?trk=profile-badge">Sasha Alcalá</a>
-            </div>
+            <a class="li-native-card" href="https://www.linkedin.com/in/sasha-alcala/" target="_blank" rel="noopener noreferrer">
+                <picture>
+                    <source srcset="public/perfil-sasha.webp" type="image/webp">
+                    <img src="public/perfil-sasha.jpg" alt="Sasha Alcalá" width="44" height="44" loading="lazy" decoding="async">
+                </picture>
+                <span class="li-native-meta">
+                    <span class="li-native-name">Sasha Alcalá</span>
+                    <span class="li-native-role">Data Scientist & AI Automation · LinkedIn</span>
+                </span>
+                <span class="li-native-pill">Ver Perfil</span>
+            </a>
             <div style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">
                 <p>&copy; Copyright <strong style="color: var(--text-main);">Sasha Alcalá Data Analyst</strong> | Analista de Datos | AI Automation</p>
                 <p style="margin-top: 0.5rem; font-size: 0.8rem;">Designed & Automated with Python</p>
@@ -1632,10 +1669,11 @@
             if(beep) { beep.volume = 0.2; beep.play().catch(e => {}); }
         }
         
-        function filterProjects(category) {
+        function filterProjects(category, evt) {
             let btns = document.getElementsByClassName('filter-btn');
             for(let btn of btns) btn.classList.remove('active');
-            event.target.classList.add('active');
+            const targetBtn = evt ? (evt.currentTarget || evt.target) : null;
+            if (targetBtn) targetBtn.classList.add('active');
             let cards = document.querySelectorAll('.bento-grid .card');
             cards.forEach(card => {
                 if(category === 'all' || card.getAttribute('data-category') === category) {
@@ -1760,9 +1798,13 @@
         function toggleLang(lang) {
             if (lang === currentLang) return;
             currentLang = lang;
-            document.getElementById('lang-es').classList.toggle('active', currentLang === 'es');
-            document.getElementById('lang-en').classList.toggle('active', currentLang === 'en');
-            document.getElementById('lang-pt').classList.toggle('active', currentLang === 'pt');
+            ['es', 'en', 'pt'].forEach(code => {
+                const el = document.getElementById('lang-' + code);
+                if (!el) return;
+                const active = currentLang === code;
+                el.classList.toggle('active', active);
+                el.setAttribute('aria-pressed', active ? 'true' : 'false');
+            });
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 let key = el.getAttribute('data-i18n');
                 if(i18n[currentLang][key]) el.innerHTML = i18n[currentLang][key];
@@ -1794,35 +1836,40 @@
             }
 
             // Chart.js Radar + sincronización de Tema Claro / Oscuro
-            const ctx = document.getElementById('skillsChart').getContext('2d');
-            window.skillsRadarChart = new Chart(ctx, {
-                type: 'radar',
-                data: {
-                    labels: ['Data Analysis', 'n8n Automation', 'SQL/Databases', 'Front-End UX', 'Python Dev'],
-                    datasets: [{
-                        label: 'Skill Level',
-                        data: [90, 95, 85, 80, 88],
-                        backgroundColor: 'rgba(2, 132, 199, 0.18)',
-                        borderColor: '#0284C7',
-                        pointBackgroundColor: '#F59E0B',
-                        pointBorderColor: '#fff',
-                        pointHoverBackgroundColor: '#fff',
-                        pointHoverBorderColor: '#F59E0B'
-                    }]
-                },
-                options: {
-                    scales: { r: { angleLines: { color: 'rgba(15, 23, 42, 0.12)' }, grid: { color: 'rgba(15, 23, 42, 0.12)' }, pointLabels: { color: '#475569', font: { size: 12 } }, ticks: { display: false, min: 0, max: 100 } } },
-                    plugins: { legend: { display: false } },
-                    elements: { line: { borderWidth: 2 } }
-                }
-            });
+            const chartEl = document.getElementById('skillsChart');
+            if (typeof Chart !== 'undefined' && chartEl) {
+                const ctx = chartEl.getContext('2d');
+                window.skillsRadarChart = new Chart(ctx, {
+                    type: 'radar',
+                    data: {
+                        labels: ['Data Analysis', 'n8n Automation', 'SQL/Databases', 'Front-End UX', 'Python Dev'],
+                        datasets: [{
+                            label: 'Skill Level',
+                            data: [90, 95, 85, 80, 88],
+                            backgroundColor: 'rgba(3, 105, 161, 0.18)',
+                            borderColor: '#0369A1',
+                            pointBackgroundColor: '#F59E0B',
+                            pointBorderColor: '#fff',
+                            pointHoverBackgroundColor: '#fff',
+                            pointHoverBorderColor: '#F59E0B'
+                        }]
+                    },
+                    options: {
+                        scales: { r: { angleLines: { color: 'rgba(15, 23, 42, 0.12)' }, grid: { color: 'rgba(15, 23, 42, 0.12)' }, pointLabels: { color: '#475569', font: { size: 12 } }, ticks: { display: false, min: 0, max: 100 } } },
+                        plugins: { legend: { display: false } },
+                        elements: { line: { borderWidth: 2 } }
+                    }
+                });
+            }
             syncThemeUI(document.documentElement.getAttribute('data-theme') || 'light');
         });
 
         function syncThemeUI(theme) {
+            const btnEl = document.getElementById('theme-toggle-btn');
             const iconEl = document.getElementById('theme-icon');
             const labelEl = document.getElementById('theme-label');
             const isDark = theme === 'dark';
+            if (btnEl) btnEl.setAttribute('aria-pressed', isDark ? 'true' : 'false');
             if (iconEl) iconEl.innerText = isDark ? '☀️' : '🌙';
             if (labelEl) labelEl.innerText = isDark ? 'Modo Claro' : 'Modo Oscuro';
             if (window.skillsRadarChart) {
@@ -1831,7 +1878,7 @@
                 window.skillsRadarChart.options.scales.r.angleLines.color = gridCol;
                 window.skillsRadarChart.options.scales.r.grid.color = gridCol;
                 window.skillsRadarChart.options.scales.r.pointLabels.color = lblCol;
-                window.skillsRadarChart.data.datasets[0].borderColor = isDark ? '#38BDF8' : '#0284C7';
+                window.skillsRadarChart.data.datasets[0].borderColor = isDark ? '#38BDF8' : '#0369A1';
                 window.skillsRadarChart.update();
             }
         }
@@ -2612,7 +2659,7 @@
     <div id="intro-portal" role="region" aria-label="Portada 3D Sasha Alcalá">
         <div id="webgl-portal-canvas"></div>
         <div class="portal-ui" id="portal-ui">
-            <h2 class="portal-brand-title">Sasha Alcalá</h2>
+            <p class="portal-brand-title">Sasha Alcalá</p>
             <p class="portal-brand-sub">Data Scientist &middot; AI Automation</p>
             <div class="portal-actions">
                 <button type="button" class="portal-enter-btn" id="btn-enter-portal" onclick="if(window.enterPortfolioPortal) window.enterPortfolioPortal()">
@@ -2634,7 +2681,6 @@
                 if (p) p.classList.add('hidden-portal');
                 window.__skipPortalOnBoot = true;
             }
-            // Fallback inmediato por si WebGL demora en cargar
             window.enterPortfolioPortal = function() {
                 var p = document.getElementById('intro-portal');
                 if (p) p.classList.add('hidden-portal');
@@ -2643,12 +2689,6 @@
     </script>
 
     <script type="module">
-        import * as THREE from 'three';
-        import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
-        import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
-        import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
-        import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
-
         const container = document.getElementById('webgl-portal-canvas');
         const portal = document.getElementById('intro-portal');
         const portalUi = document.getElementById('portal-ui');
@@ -2657,128 +2697,21 @@
         let isPortalActive = !window.__skipPortalOnBoot;
         let isWarping = false;
         let warpT = 0;
-
-        const scene = new THREE.Scene();
-        scene.fog = new THREE.FogExp2(0x02040a, 0.032);
-
-        const camera = new THREE.PerspectiveCamera(52, window.innerWidth / window.innerHeight, 0.1, 120);
-        camera.position.set(0, 0, 11.5);
-
-        const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-        renderer.setSize(window.innerWidth, window.innerHeight);
-        renderer.toneMapping = THREE.ACESFilmicToneMapping;
-        renderer.toneMappingExposure = 1.15;
-        container.appendChild(renderer.domElement);
-
-        const composer = new EffectComposer(renderer);
-        composer.addPass(new RenderPass(scene, camera));
-        const bloomPass = new UnrealBloomPass(
-            new THREE.Vector2(window.innerWidth, window.innerHeight),
-            1.35,
-            0.55,
-            0.18
-        );
-        composer.addPass(bloomPass);
-        composer.addPass(new OutputPass());
-
-        const sageGroup = new THREE.Group();
-        scene.add(sageGroup);
-
-        // 1. Esfera Interior de Plasma Blanco-Cian
-        const innerCore = new THREE.Mesh(
-            new THREE.SphereGeometry(1.32, 48, 48),
-            new THREE.MeshBasicMaterial({ color: 0xe0f7fa })
-        );
-        sageGroup.add(innerCore);
-
-        // 2. Halo Volumétrico Azul Cobalto / Slime
-        const auraMesh = new THREE.Mesh(
-            new THREE.SphereGeometry(1.68, 48, 48),
-            new THREE.MeshBasicMaterial({
-                color: 0x0288d1,
-                transparent: true,
-                opacity: 0.34,
-                blending: THREE.AdditiveBlending,
-                depthWrite: false
-            })
-        );
-        sageGroup.add(auraMesh);
-
-        // 3. Geometría Geodésica ("Gran Sabio")
-        const shellLines = new THREE.LineSegments(
-            new THREE.WireframeGeometry(new THREE.IcosahedronGeometry(2.02, 1)),
-            new THREE.LineBasicMaterial({ color: 0x7dd3fc, transparent: true, opacity: 0.52, blending: THREE.AdditiveBlending })
-        );
-        sageGroup.add(shellLines);
-
-        const innerOctLines = new THREE.LineSegments(
-            new THREE.WireframeGeometry(new THREE.IcosahedronGeometry(1.58, 0)),
-            new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.45 })
-        );
-        sageGroup.add(innerOctLines);
-
-        // 4. Tres Anillos Giroscópicos 3D Reales
-        function makeOrbitalRing(radius, tube, color, opacity) {
-            return new THREE.Mesh(
-                new THREE.TorusGeometry(radius, tube, 16, 140),
-                new THREE.MeshBasicMaterial({ color, transparent: true, opacity, blending: THREE.AdditiveBlending })
-            );
-        }
-        const ring1 = makeOrbitalRing(2.55, 0.014, 0x4fc3f7, 0.72);
-        ring1.rotation.set(1.15, 0.3, 0);
-        sageGroup.add(ring1);
-
-        const ring2 = makeOrbitalRing(3.25, 0.012, 0x38bdf8, 0.46);
-        ring2.rotation.set(-0.85, 0.65, 0.4);
-        sageGroup.add(ring2);
-
-        const ring3 = makeOrbitalRing(4.05, 0.010, 0xbae6fd, 0.28);
-        ring3.rotation.set(0.42, -0.9, 0.2);
-        sageGroup.add(ring3);
-
-        // 5. Red Neuronal Tridimensional Viva
-        const NODE_COUNT = 82;
-        const nodePositions = [];
-        const nodeVelocities = [];
-        const pointsArray = new Float32Array(NODE_COUNT * 3);
-
-        for (let i = 0; i < NODE_COUNT; i++) {
-            const r = 2.9 + Math.random() * 4.4;
-            const theta = Math.random() * Math.PI * 2;
-            const phi = Math.acos(2 * Math.random() - 1);
-            const x = r * Math.sin(phi) * Math.cos(theta);
-            const y = r * Math.sin(phi) * Math.sin(theta);
-            const z = r * Math.cos(phi);
-            nodePositions.push(new THREE.Vector3(x, y, z));
-            nodeVelocities.push(new THREE.Vector3(
-                (Math.random() - 0.5) * 0.008,
-                (Math.random() - 0.5) * 0.008,
-                (Math.random() - 0.5) * 0.008
-            ));
-            pointsArray[i * 3] = x;
-            pointsArray[i * 3 + 1] = y;
-            pointsArray[i * 3 + 2] = z;
-        }
-
-        const nodesGeo = new THREE.BufferGeometry();
-        nodesGeo.setAttribute('position', new THREE.BufferAttribute(pointsArray, 3));
-        const nodesPoints = new THREE.Points(
-            nodesGeo,
-            new THREE.PointsMaterial({ color: 0x4fc3f7, size: 0.09, transparent: true, opacity: 0.92, blending: THREE.AdditiveBlending })
-        );
-        sageGroup.add(nodesPoints);
-
-        const linePositions = new Float32Array(NODE_COUNT * NODE_COUNT * 6);
-        const netGeo = new THREE.BufferGeometry();
-        netGeo.setAttribute('position', new THREE.BufferAttribute(linePositions, 3));
-        const netLines = new THREE.LineSegments(
-            netGeo,
-            new THREE.LineBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.24, blending: THREE.AdditiveBlending })
-        );
-        sageGroup.add(netLines);
-
         let pointerX = 0, pointerY = 0;
+
+        function canUseWebGL() {
+            try {
+                const probe = document.createElement('canvas');
+                const gl = probe.getContext('webgl2') || probe.getContext('webgl');
+                if (!gl) return false;
+                const lose = gl.getExtension('WEBGL_lose_context');
+                if (lose) lose.loseContext();
+                return true;
+            } catch (e) {
+                return false;
+            }
+        }
+
         window.addEventListener('pointermove', (e) => {
             if (!isPortalActive) return;
             pointerX = (e.clientX / window.innerWidth - 0.5) * 2;
@@ -2803,19 +2736,6 @@
             }, 860);
         };
 
-        window.replay3DPortal = function() {
-            isPortalActive = true;
-            isWarping = false;
-            warpT = 0;
-            camera.position.set(0, 0, 11.5);
-            camera.fov = 52;
-            camera.updateProjectionMatrix();
-            bloomPass.strength = 1.35;
-            portal.classList.remove('hidden-portal');
-            portalUi.classList.remove('warping');
-            requestAnimationFrame(animatePortal);
-        };
-
         window.addEventListener('wheel', (e) => {
             if (isPortalActive && e.deltaY > 18) window.enterPortfolioPortal();
         }, { passive: true });
@@ -2829,82 +2749,325 @@
             if (touchStartY - e.changedTouches[0].clientY > 45) window.enterPortfolioPortal();
         }, { passive: true });
 
-        window.addEventListener('resize', () => {
-            if (!isPortalActive) return;
-            camera.aspect = window.innerWidth / window.innerHeight;
-            camera.updateProjectionMatrix();
-            renderer.setSize(window.innerWidth, window.innerHeight);
-            composer.setSize(window.innerWidth, window.innerHeight);
-        });
+        // Fallback ligero 2D (cero WebGL / cero errores en navegadores sin GPU)
+        function startFallback2DPortal() {
+            const canvas = document.createElement('canvas');
+            canvas.style.width = '100%';
+            canvas.style.height = '100%';
+            canvas.style.display = 'block';
+            container.appendChild(canvas);
+            const ctx = canvas.getContext('2d');
+            if (!ctx) return;
 
-        const clock = new THREE.Clock();
+            let w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+            function resize2D() {
+                w = window.innerWidth;
+                h = window.innerHeight;
+                canvas.width = Math.round(w * dpr);
+                canvas.height = Math.round(h * dpr);
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            resize2D();
+            window.addEventListener('resize', () => { if (isPortalActive) resize2D(); });
 
-        function animatePortal() {
-            if (!isPortalActive) return;
-            requestAnimationFrame(animatePortal);
+            const nodes = Array.from({ length: 48 }, () => ({
+                x: Math.random() * w,
+                y: Math.random() * h,
+                vx: (Math.random() - 0.5) * 0.55,
+                vy: (Math.random() - 0.5) * 0.55,
+                r: 1.5 + Math.random() * 2.2
+            }));
 
-            const t = clock.getElapsedTime();
-            const pulse = 1 + Math.sin(t * 2.1) * 0.045;
-            innerCore.scale.setScalar(pulse);
-            auraMesh.scale.setScalar(1 + Math.sin(t * 2.1 + 0.6) * 0.08);
+            let t0 = performance.now();
+            function animate2D(now) {
+                if (!isPortalActive) return;
+                requestAnimationFrame(animate2D);
+                const t = (now - t0) * 0.001;
+                ctx.clearRect(0, 0, w, h);
 
-            shellLines.rotation.y = t * 0.22;
-            shellLines.rotation.x = t * 0.14;
-            innerOctLines.rotation.y = -t * 0.35;
-            innerOctLines.rotation.z = t * 0.2;
+                const cx = w * 0.5 + pointerX * 22;
+                const cy = h * 0.5 + pointerY * 16;
+                const baseR = Math.min(w, h) * 0.22;
 
-            ring1.rotation.z = t * 0.42;
-            ring1.rotation.x = 1.15 + Math.sin(t * 0.5) * 0.15;
-            ring2.rotation.z = -t * 0.31;
-            ring2.rotation.y = 0.65 + Math.cos(t * 0.4) * 0.18;
-            ring3.rotation.z = t * 0.19;
+                // Halo núcleo Gran Sabio
+                const grad = ctx.createRadialGradient(cx, cy, baseR * 0.1, cx, cy, baseR * 1.6);
+                grad.addColorStop(0, 'rgba(186, 230, 253, 0.34)');
+                grad.addColorStop(0.45, 'rgba(2, 132, 199, 0.16)');
+                grad.addColorStop(1, 'rgba(2, 4, 10, 0)');
+                ctx.fillStyle = grad;
+                ctx.beginPath();
+                ctx.arc(cx, cy, baseR * 1.6, 0, Math.PI * 2);
+                ctx.fill();
 
-            const posAttr = nodesGeo.attributes.position.array;
-            let segIdx = 0;
-            for (let i = 0; i < NODE_COUNT; i++) {
-                const p = nodePositions[i];
-                const v = nodeVelocities[i];
-                p.add(v);
-                const distOrigin = p.length();
-                if (distOrigin > 7.3 || distOrigin < 2.7) v.multiplyScalar(-1);
+                // Anillos orbitales
+                [1.0, 1.35, 1.7].forEach((mult, idx) => {
+                    ctx.save();
+                    ctx.translate(cx, cy);
+                    ctx.rotate(t * (idx % 2 === 0 ? 0.25 : -0.18) + idx);
+                    ctx.strokeStyle = `rgba(56, 189, 248, ${0.35 - idx * 0.08})`;
+                    ctx.lineWidth = 1.4;
+                    ctx.beginPath();
+                    ctx.ellipse(0, 0, baseR * mult, baseR * mult * 0.42, 0, 0, Math.PI * 2);
+                    ctx.stroke();
+                    ctx.restore();
+                });
 
-                posAttr[i * 3] = p.x;
-                posAttr[i * 3 + 1] = p.y;
-                posAttr[i * 3 + 2] = p.z;
-
-                for (let j = i + 1; j < NODE_COUNT; j++) {
-                    const p2 = nodePositions[j];
-                    if (p.distanceToSquared(p2) < 5.1) {
-                        linePositions[segIdx++] = p.x;
-                        linePositions[segIdx++] = p.y;
-                        linePositions[segIdx++] = p.z;
-                        linePositions[segIdx++] = p2.x;
-                        linePositions[segIdx++] = p2.y;
-                        linePositions[segIdx++] = p2.z;
+                // Red neuronal 2D
+                for (let i = 0; i < nodes.length; i++) {
+                    const n = nodes[i];
+                    n.x = (n.x + n.vx + w) % w;
+                    n.y = (n.y + n.vy + h) % h;
+                    ctx.fillStyle = 'rgba(125, 211, 252, 0.85)';
+                    ctx.beginPath();
+                    ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+                    ctx.fill();
+                    for (let j = i + 1; j < nodes.length; j++) {
+                        const m = nodes[j];
+                        const dx = n.x - m.x, dy = n.y - m.y;
+                        const d2 = dx * dx + dy * dy;
+                        if (d2 < 24000) {
+                            ctx.strokeStyle = `rgba(56, 189, 248, ${(1 - d2 / 24000) * 0.24})`;
+                            ctx.lineWidth = 1;
+                            ctx.beginPath();
+                            ctx.moveTo(n.x, n.y);
+                            ctx.lineTo(m.x, m.y);
+                            ctx.stroke();
+                        }
                     }
                 }
             }
-            nodesGeo.attributes.position.needsUpdate = true;
-            netGeo.setDrawRange(0, segIdx / 3);
-            netGeo.attributes.position.needsUpdate = true;
 
-            sageGroup.rotation.y += (pointerX * 0.38 - sageGroup.rotation.y) * 0.05;
-            sageGroup.rotation.x += (pointerY * 0.28 - sageGroup.rotation.x) * 0.05;
+            window.replay3DPortal = function() {
+                isPortalActive = true;
+                isWarping = false;
+                warpT = 0;
+                resize2D();
+                portal.classList.remove('hidden-portal');
+                portalUi.classList.remove('warping');
+                requestAnimationFrame(animate2D);
+            };
 
-            if (isWarping) {
-                warpT = Math.min(1, warpT + 0.042);
-                const ease = warpT * warpT;
-                camera.position.z = 11.5 - ease * 10.6;
-                camera.fov = 52 + ease * 45;
-                camera.updateProjectionMatrix();
-                bloomPass.strength = 1.35 + ease * 3.2;
-            }
-
-            composer.render();
+            if (isPortalActive) requestAnimationFrame(animate2D);
         }
 
-        if (isPortalActive) {
-            animatePortal();
+        async function startWebGL3DPortal() {
+            const [THREE, { EffectComposer }, { RenderPass }, { UnrealBloomPass }, { OutputPass }] = await Promise.all([
+                import('three'),
+                import('three/addons/postprocessing/EffectComposer.js'),
+                import('three/addons/postprocessing/RenderPass.js'),
+                import('three/addons/postprocessing/UnrealBloomPass.js'),
+                import('three/addons/postprocessing/OutputPass.js')
+            ]);
+
+            const scene = new THREE.Scene();
+            scene.fog = new THREE.FogExp2(0x02040a, 0.032);
+
+            const camera = new THREE.PerspectiveCamera(52, window.innerWidth / window.innerHeight, 0.1, 120);
+            camera.position.set(0, 0, 11.5);
+
+            const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.toneMapping = THREE.ACESFilmicToneMapping;
+            renderer.toneMappingExposure = 1.15;
+            container.appendChild(renderer.domElement);
+
+            const composer = new EffectComposer(renderer);
+            composer.addPass(new RenderPass(scene, camera));
+            const bloomPass = new UnrealBloomPass(
+                new THREE.Vector2(window.innerWidth, window.innerHeight),
+                1.35,
+                0.55,
+                0.18
+            );
+            composer.addPass(bloomPass);
+            composer.addPass(new OutputPass());
+
+            const sageGroup = new THREE.Group();
+            scene.add(sageGroup);
+
+            const innerCore = new THREE.Mesh(
+                new THREE.SphereGeometry(1.32, 48, 48),
+                new THREE.MeshBasicMaterial({ color: 0xe0f7fa })
+            );
+            sageGroup.add(innerCore);
+
+            const auraMesh = new THREE.Mesh(
+                new THREE.SphereGeometry(1.68, 48, 48),
+                new THREE.MeshBasicMaterial({
+                    color: 0x0288d1,
+                    transparent: true,
+                    opacity: 0.34,
+                    blending: THREE.AdditiveBlending,
+                    depthWrite: false
+                })
+            );
+            sageGroup.add(auraMesh);
+
+            const shellLines = new THREE.LineSegments(
+                new THREE.WireframeGeometry(new THREE.IcosahedronGeometry(2.02, 1)),
+                new THREE.LineBasicMaterial({ color: 0x7dd3fc, transparent: true, opacity: 0.52, blending: THREE.AdditiveBlending })
+            );
+            sageGroup.add(shellLines);
+
+            const innerOctLines = new THREE.LineSegments(
+                new THREE.WireframeGeometry(new THREE.IcosahedronGeometry(1.58, 0)),
+                new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.45 })
+            );
+            sageGroup.add(innerOctLines);
+
+            function makeOrbitalRing(radius, tube, color, opacity) {
+                return new THREE.Mesh(
+                    new THREE.TorusGeometry(radius, tube, 16, 140),
+                    new THREE.MeshBasicMaterial({ color, transparent: true, opacity, blending: THREE.AdditiveBlending })
+                );
+            }
+            const ring1 = makeOrbitalRing(2.55, 0.014, 0x4fc3f7, 0.72);
+            ring1.rotation.set(1.15, 0.3, 0);
+            sageGroup.add(ring1);
+
+            const ring2 = makeOrbitalRing(3.25, 0.012, 0x38bdf8, 0.46);
+            ring2.rotation.set(-0.85, 0.65, 0.4);
+            sageGroup.add(ring2);
+
+            const ring3 = makeOrbitalRing(4.05, 0.010, 0xbae6fd, 0.28);
+            ring3.rotation.set(0.42, -0.9, 0.2);
+            sageGroup.add(ring3);
+
+            const NODE_COUNT = 82;
+            const nodePositions = [];
+            const nodeVelocities = [];
+            const pointsArray = new Float32Array(NODE_COUNT * 3);
+
+            for (let i = 0; i < NODE_COUNT; i++) {
+                const r = 2.9 + Math.random() * 4.4;
+                const theta = Math.random() * Math.PI * 2;
+                const phi = Math.acos(2 * Math.random() - 1);
+                const x = r * Math.sin(phi) * Math.cos(theta);
+                const y = r * Math.sin(phi) * Math.sin(theta);
+                const z = r * Math.cos(phi);
+                nodePositions.push(new THREE.Vector3(x, y, z));
+                nodeVelocities.push(new THREE.Vector3(
+                    (Math.random() - 0.5) * 0.008,
+                    (Math.random() - 0.5) * 0.008,
+                    (Math.random() - 0.5) * 0.008
+                ));
+                pointsArray[i * 3] = x;
+                pointsArray[i * 3 + 1] = y;
+                pointsArray[i * 3 + 2] = z;
+            }
+
+            const nodesGeo = new THREE.BufferGeometry();
+            nodesGeo.setAttribute('position', new THREE.BufferAttribute(pointsArray, 3));
+            const nodesPoints = new THREE.Points(
+                nodesGeo,
+                new THREE.PointsMaterial({ color: 0x4fc3f7, size: 0.09, transparent: true, opacity: 0.92, blending: THREE.AdditiveBlending })
+            );
+            sageGroup.add(nodesPoints);
+
+            const linePositions = new Float32Array(NODE_COUNT * NODE_COUNT * 6);
+            const netGeo = new THREE.BufferGeometry();
+            netGeo.setAttribute('position', new THREE.BufferAttribute(linePositions, 3));
+            const netLines = new THREE.LineSegments(
+                netGeo,
+                new THREE.LineBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.24, blending: THREE.AdditiveBlending })
+            );
+            sageGroup.add(netLines);
+
+            const clock = new THREE.Clock();
+
+            function animatePortal() {
+                if (!isPortalActive) return;
+                requestAnimationFrame(animatePortal);
+
+                const t = clock.getElapsedTime();
+                const pulse = 1 + Math.sin(t * 2.1) * 0.045;
+                innerCore.scale.setScalar(pulse);
+                auraMesh.scale.setScalar(1 + Math.sin(t * 2.1 + 0.6) * 0.08);
+
+                shellLines.rotation.y = t * 0.22;
+                shellLines.rotation.x = t * 0.14;
+                innerOctLines.rotation.y = -t * 0.35;
+                innerOctLines.rotation.z = t * 0.2;
+
+                ring1.rotation.z = t * 0.42;
+                ring1.rotation.x = 1.15 + Math.sin(t * 0.5) * 0.15;
+                ring2.rotation.z = -t * 0.31;
+                ring2.rotation.y = 0.65 + Math.cos(t * 0.4) * 0.18;
+                ring3.rotation.z = t * 0.19;
+
+                const posAttr = nodesGeo.attributes.position.array;
+                let segIdx = 0;
+                for (let i = 0; i < NODE_COUNT; i++) {
+                    const p = nodePositions[i];
+                    const v = nodeVelocities[i];
+                    p.add(v);
+                    const distOrigin = p.length();
+                    if (distOrigin > 7.3 || distOrigin < 2.7) v.multiplyScalar(-1);
+
+                    posAttr[i * 3] = p.x;
+                    posAttr[i * 3 + 1] = p.y;
+                    posAttr[i * 3 + 2] = p.z;
+
+                    for (let j = i + 1; j < NODE_COUNT; j++) {
+                        const p2 = nodePositions[j];
+                        if (p.distanceToSquared(p2) < 5.1) {
+                            linePositions[segIdx++] = p.x;
+                            linePositions[segIdx++] = p.y;
+                            linePositions[segIdx++] = p.z;
+                            linePositions[segIdx++] = p2.x;
+                            linePositions[segIdx++] = p2.y;
+                            linePositions[segIdx++] = p2.z;
+                        }
+                    }
+                }
+                nodesGeo.attributes.position.needsUpdate = true;
+                netGeo.setDrawRange(0, segIdx / 3);
+                netGeo.attributes.position.needsUpdate = true;
+
+                sageGroup.rotation.y += (pointerX * 0.38 - sageGroup.rotation.y) * 0.05;
+                sageGroup.rotation.x += (pointerY * 0.28 - sageGroup.rotation.x) * 0.05;
+
+                if (isWarping) {
+                    warpT = Math.min(1, warpT + 0.042);
+                    const ease = warpT * warpT;
+                    camera.position.z = 11.5 - ease * 10.6;
+                    camera.fov = 52 + ease * 45;
+                    camera.updateProjectionMatrix();
+                    bloomPass.strength = 1.35 + ease * 3.2;
+                }
+
+                composer.render();
+            }
+
+            window.replay3DPortal = function() {
+                isPortalActive = true;
+                isWarping = false;
+                warpT = 0;
+                camera.position.set(0, 0, 11.5);
+                camera.fov = 52;
+                camera.updateProjectionMatrix();
+                bloomPass.strength = 1.35;
+                portal.classList.remove('hidden-portal');
+                portalUi.classList.remove('warping');
+                requestAnimationFrame(animatePortal);
+            };
+
+            window.addEventListener('resize', () => {
+                if (!isPortalActive) return;
+                camera.aspect = window.innerWidth / window.innerHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(window.innerWidth, window.innerHeight);
+                composer.setSize(window.innerWidth, window.innerHeight);
+            });
+
+            if (isPortalActive) animatePortal();
+        }
+
+        if (canUseWebGL()) {
+            startWebGL3DPortal().catch(() => startFallback2DPortal());
+        } else {
+            startFallback2DPortal();
         }
     </script>
 </body>

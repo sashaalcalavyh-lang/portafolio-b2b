@@ -1,0 +1,23 @@
+# Sasha Alcalá — Data Scientist & AI Automation Architect
+
+> Portafolio profesional de Sasha Alcalá (Chile). Data Scientist y Arquitecta de Automatización IA especializada en plataformas SaaS con FastAPI y PostgreSQL, despliegue self-hosted en Docker/Linux VPS, WhatsApp Cloud API oficial de Meta, CRMs omnicanal con Multi-LLM y RAG, servidores MCP y pipelines autónomos de video con FFmpeg y Faster-Whisper.
+
+## Proyectos Actuales en Producción (2026)
+
+- [CoVet SaaS](https://vet.142.132.233.38.sslip.io/): Plataforma clínica veterinaria multi-tenant (FastAPI, PostgreSQL, Docker, Caddy) con WhatsApp Cloud API oficial de Meta v21.0, triaje inteligente por especie, fichas médicas SOAP con IA, firma digital en canvas, recetas PDF firmadas, backups cifrados AES-256 y pagos Mercado Pago. ([GitHub](https://github.com/sashaalcalavyh-lang/vet))
+- [Sofía CRM Omnicanal — Demo en Vivo](https://sofia.142.132.233.38.sslip.io/demo): CRM 100% self-hosted con cerebro Multi-LLM (OpenRouter, Claude, OpenAI, Gemini, DeepSeek) con failover y tope mensual en USD, motor RAG (PDF/DOCX/XLSX/CSV), 4 plantillas de nicho en 1 clic, agenda integrada, control humano y widget web embebible. ([Portal](https://sofia.142.132.233.38.sslip.io/))
+- [Auto-Editor de Video IA 24/7 & Social Studio — Arquitectura PDF](https://142.132.233.38.sslip.io/reels-studio/pdf/arquitectura-editor-ia.pdf): Pipeline autónomo en Python + FastAPI + FFmpeg + Faster-Whisper corriendo en VPS Linux sin GPU (~80 MB RAM pico), publicación multired (Instagram, TikTok, YouTube Shorts, Facebook) y motor Auto-DM propio a $0. ([Reel de muestra en YouTube](https://www.youtube.com/shorts/R_0OCvPDrN0))
+
+## Sitio Principal
+
+- [Portafolio Web](https://portafolio.142.132.233.38.sslip.io/): Vista interactiva con diagnóstico IA, casos de estudio B2B en ES/EN/PT, proyectos de datos y agendamiento de asesoría.
+- [Diagnóstico Rápido IA](https://portafolio.142.132.233.38.sslip.io/#diagnostico-ia): Consultor interactivo para evaluar automatización en clínicas, restaurantes, e-commerce, datos y edición automática de Reels.
+- [Trabajos Realizados](https://portafolio.142.132.233.38.sslip.io/#trabajos): Casos destacados (CoVet SaaS, Sofía CRM Omnicanal, Auto-Editor de Video IA, Lincoln Physiotherapies, Famores, Pet Exotic) y repositorios de Machine Learning, SQL y n8n.
+- [Servicios](https://portafolio.142.132.233.38.sslip.io/#servicios): Automatización y agentes IA (n8n + MCP), WhatsApp Cloud API y CRMs con RAG, SaaS a medida con cobros, pipelines de video IA y Auto-DM, limpieza de datos en Python/SQL y dashboards.
+
+## Perfiles Oficiales
+
+- [LinkedIn](https://www.linkedin.com/in/sasha-alcala/): Trayectoria profesional y contacto B2B.
+- [Fiverr](https://www.fiverr.com/sashaalcala): Servicios empaquetados de WhatsApp Cloud API, n8n self-hosted en VPS Docker, MCP Servers + Claude Agents y limpieza de datos en Python.
+- [Upwork](https://www.upwork.com/freelancers/~01e9ec50f455c8b3be): Perfil freelance internacional.
+- [GitHub](https://github.com/sashaalcalavyh-lang): Repositorios públicos de CoVet, Data Science, Python y automatización.

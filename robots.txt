@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portafolio.142.132.233.38.sslip.io/sitemap.xml

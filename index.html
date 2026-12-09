@@ -2726,7 +2726,8 @@
                 btn.disabled = false;
                 btn.innerText = "💳 Ir a Pagar $15.000 CLP en Mercado Pago →";
                 statusEl.style.display = 'block';
-                statusEl.innerHTML = `⚠️ <strong>Horario seleccionado (${payload.dateLabel} a las ${payload.time} hrs Chile):</strong> No se pudo conectar con la pasarela en este momento. Intenta de nuevo en unos segundos.`;
+                const _esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+                statusEl.innerHTML = `⚠️ <strong>Horario seleccionado (${_esc(payload.dateLabel)} a las ${_esc(payload.time)} hrs Chile):</strong> No se pudo conectar con la pasarela en este momento. Intenta de nuevo en unos segundos.`;
             }
         }
 
